@@ -2248,5 +2248,230 @@ const TICKETS = {
     "w": "There are = it exists. 👥"
    }
   ]
+ },
+ "u6-d8r": {
+  "cls": "PSE 2B",
+  "day": 8,
+  "date": "Tuesday 8 December 2026",
+  "title": "Mission Review",
+  "group": "Galaxy Champions 🏆",
+  "members": [
+   "Mona",
+   "Tala",
+   "Hind"
+  ],
+  "theme": {
+   "a": "#FF3DA5",
+   "b": "#5B21B6",
+   "c": "#FFD166",
+   "bg": "#0E0624"
+  },
+  "intro": "{name}!!! 🏆 last review before the test. 8 questions, we can do this!",
+  "outro": "You're ready, {name} 🌟 Good luck on Thursday! 🍀",
+  "qs": [
+   {
+    "who": "Mona",
+    "q": "Girls 🏆 the robot \"never gets tired\". Is that an advantage or a disadvantage?",
+    "o": [
+     "an advantage",
+     "a disadvantage"
+    ],
+    "a": 0,
+    "w": "Paragraph 2 = advantages. ✅"
+   },
+   {
+    "who": "Tala",
+    "q": "T, F or NG? \"Most nurses in Japan want robots.\" 🤔",
+    "o": [
+     "NG: the text doesn't say",
+     "True",
+     "False"
+    ],
+    "a": 0,
+    "w": "Not in the text = Not Given. 🔍"
+   },
+   {
+    "who": "Hind",
+    "q": "I'm 90% sure robots will help nurses. So robots …",
+    "o": [
+     "will probably help nurses",
+     "could possibly help nurses",
+     "definitely won't help nurses"
+    ],
+    "a": 0,
+    "w": "90% = will probably. 🤖"
+   },
+   {
+    "who": "Mona",
+    "q": "Japan, ___ has an old population, uses robots 🇯🇵",
+    "o": [
+     "which",
+     "that",
+     "who"
+    ],
+    "a": 0,
+    "w": "Comma = non-defining = which (never that). ✋"
+   },
+   {
+    "who": "Tala",
+    "q": "The problem ___ robots is the cost 💸",
+    "o": [
+     "with",
+     "of",
+     "on"
+    ],
+    "a": 0,
+    "w": "problem WITH. 👌"
+   },
+   {
+    "who": "Hind",
+    "q": "Which word means \"take away the human qualities\"? 🧠",
+    "o": [
+     "dehumanize",
+     "disorganize",
+     "rethink"
+    ],
+    "a": 0,
+    "w": "de- + human + -ize. 💡"
+   },
+   {
+    "who": "Mona",
+    "q": "\"Robots are useful, they work all night.\" What is the problem? ✍️",
+    "o": [
+     "a comma splice: two sentences with a comma",
+     "a spelling mistake",
+     "nothing"
+    ],
+    "a": 0,
+    "w": "Use \"because\" or a full stop! 🛑"
+   },
+   {
+    "who": "Tala",
+    "q": "Last one! On Thursday, what do you do FIRST in the reading section? 📖",
+    "o": [
+     "Read the questions first.",
+     "Read every word slowly.",
+     "Start the writing."
+    ],
+    "a": 0,
+    "w": "Questions first, then skim and scan. Good luck on Thursorrow!! 🍀💖"
+   }
+  ]
+ },
+ "p1u6-d8r": {
+  "cls": "PSE 1B",
+  "day": 9,
+  "date": "Tuesday 8 December 2026",
+  "title": "Business Review",
+  "group": "Champions Board 🏆",
+  "members": [
+   "Omar",
+   "Lina",
+   "Faisal"
+  ],
+  "av": [
+   "💼",
+   "🚀",
+   "📈",
+   "💡"
+  ],
+  "theme": {
+   "a": "#F43F5E",
+   "b": "#BE123C",
+   "c": "#22D3EE",
+   "bg": "#140A24"
+  },
+  "intro": "{name}! 🏆 Last review before the test: 8 questions. Let's go!",
+  "outro": "You're ready, {name}! 🌟 Good luck on Thursday! 🍀",
+  "qs": [
+   {
+    "who": "Omar",
+    "q": "Team 🏆 \"somebody you work with\" is a ...",
+    "o": [
+     "colleague",
+     "customer",
+     "manager"
+    ],
+    "a": 0,
+    "w": "colleague. 🤝"
+   },
+   {
+    "who": "Lina",
+    "q": "T, F or NG? \"The brothers studied business at university.\"",
+    "o": [
+     "Not Given",
+     "True",
+     "False"
+    ],
+    "a": 0,
+    "w": "The text does not say it. 🔍"
+   },
+   {
+    "who": "Faisal",
+    "q": "What did Nakhla Coffee introduce in 2020?",
+    "o": [
+     "a delivery app",
+     "a coffee truck",
+     "a business partner"
+    ],
+    "a": 0,
+    "w": "A delivery app. 📱"
+   },
+   {
+    "who": "Omar",
+    "q": "\"Today, the company ___ 150 people.\"",
+    "o": [
+     "employs",
+     "employed",
+     "employ"
+    ],
+    "a": 0,
+    "w": "Today → present simple. ✅"
+   },
+   {
+    "who": "Lina",
+    "q": "\"In 2022, they ___ a business partner.\"",
+    "o": [
+     "found",
+     "finded",
+     "find"
+    ],
+    "a": 0,
+    "w": "find → found. 🔎"
+   },
+   {
+    "who": "Faisal",
+    "q": "Which is correct?",
+    "o": [
+     "When the café opened, many customers came.",
+     "When the café opened many customers came.",
+     "Many customers came, when the café opened."
+    ],
+    "a": 0,
+    "w": "when clause first → comma. ✏️"
+   },
+   {
+    "who": "Omar",
+    "q": "In timed writing, what do you do FIRST?",
+    "o": [
+     "Plan for five minutes.",
+     "Start writing immediately.",
+     "Write the title only."
+    ],
+    "a": 0,
+    "w": "Plan, write, check. 📝"
+   },
+   {
+    "who": "Lina",
+    "q": "Last one! Before you finish the test ...",
+    "o": [
+     "check every answer and leave no blanks",
+     "leave early",
+     "only check the writing"
+    ],
+    "a": 0,
+    "w": "Good luck on Thursday, team! 🍀🏆"
+   }
+  ]
  }
 };
