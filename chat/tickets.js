@@ -2132,5 +2132,121 @@ const TICKETS = {
     "w": "Topic + both sides of the argument. ⚖️"
    }
   ]
+ },
+ "p1u6-d7m": {
+  "cls": "PSE 1B",
+  "day": 7,
+  "date": "Monday 7 December 2026",
+  "title": "Story to Launch",
+  "group": "Launch Crew 🚀",
+  "members": [
+   "Omar",
+   "Lina",
+   "Faisal"
+  ],
+  "av": [
+   "💼",
+   "🚀",
+   "📈",
+   "💡"
+  ],
+  "theme": {
+   "a": "#10B981",
+   "b": "#047857",
+   "c": "#FDE047",
+   "bg": "#03140C"
+  },
+  "intro": "Hi {name}! ✍️ Write, check and launch: 8 quick questions?",
+  "outro": "Super, {name}! 🎉 Tomorrow: the big Unit 6 review before Thursday 🏆",
+  "qs": [
+   {
+    "who": "Omar",
+    "q": "Team ✍️ what does the topic sentence do?",
+    "o": [
+     "It says what the paragraph is about.",
+     "It gives the last date.",
+     "It lists all the events."
+    ],
+    "a": 0,
+    "w": "The business + the main idea. 🎯"
+   },
+   {
+    "who": "Lina",
+    "q": "How many main events will you write about?",
+    "o": [
+     "four",
+     "seven",
+     "two"
+    ],
+    "a": 0,
+    "w": "Four events from your timeline (Exercise 2). 4️⃣"
+   },
+   {
+    "who": "Faisal",
+    "q": "\"___ first, customers chose films on the website.\"",
+    "o": [
+     "At",
+     "In",
+     "On"
+    ],
+    "a": 0,
+    "w": "At first = at the beginning. ⏱️"
+   },
+   {
+    "who": "Omar",
+    "q": "\"When Netflix ___ its first series, it won three Emmys.\"",
+    "o": [
+     "introduced",
+     "introduces",
+     "introduce"
+    ],
+    "a": 0,
+    "w": "Past simple in both clauses. 🏆"
+   },
+   {
+    "who": "Lina",
+    "q": "Team 🚀 the task checklist asks about ...",
+    "o": [
+     "the content: events, dates, details",
+     "only spelling",
+     "only the title"
+    ],
+    "a": 0,
+    "w": "Revise content first. ✅"
+   },
+   {
+    "who": "Faisal",
+    "q": "The code VF means ...",
+    "o": [
+     "verb form",
+     "very fast",
+     "vocabulary"
+    ],
+    "a": 0,
+    "w": "VF = verb form: buyed → bought. 🔧"
+   },
+   {
+    "who": "Omar",
+    "q": "\"In 2012, two friends ___ a business.\"",
+    "o": [
+     "set up",
+     "made up",
+     "did"
+    ],
+    "a": 0,
+    "w": "set up a business. 💼"
+   },
+   {
+    "who": "Lina",
+    "q": "Last one! \"___ many customers today.\"",
+    "o": [
+     "There are",
+     "They are",
+     "Their are"
+    ],
+    "a": 0,
+    "w": "There are = it exists. 👥"
+   }
+  ]
  }
 };
