@@ -2023,5 +2023,114 @@ const TICKETS = {
     "w": "Good luck tomorrow, team! 🍀🏆"
    }
   ]
+ },
+ "u6-d7m": {
+  "cls": "PSE 2B",
+  "day": 7,
+  "date": "Monday 7 December 2026",
+  "title": "Build the Essay",
+  "group": "Nova Girls 🌟",
+  "members": [
+   "Aseel",
+   "Bayan",
+   "Shoug"
+  ],
+  "theme": {
+   "a": "#E0218A",
+   "b": "#9D174D",
+   "c": "#FFB547",
+   "bg": "#1A0619"
+  },
+  "intro": "Hi {name} 🌟 commas, prepositions and introductions. 8 questions, let's go!",
+  "outro": "Amazing, {name} 🎉 Tonight: write your draft. Tomorrow: the big review before Thursday! 💪",
+  "qs": [
+   {
+    "who": "Aseel",
+    "q": "Girls 🌟 which sentence needs commas?",
+    "o": [
+     "Riyadh, which is the capital, is huge.",
+     "The girls who sit at the back are quiet.",
+     "Phones that have face ID are expensive."
+    ],
+    "a": 0,
+    "w": "Extra information = commas. 🏙️"
+   },
+   {
+    "who": "Bayan",
+    "q": "\"My sister, who lives in Jeddah, is a doctor.\" How many sisters do I have? 👭",
+    "o": [
+     "one",
+     "more than one"
+    ],
+    "a": 0,
+    "w": "Commas = extra info, only one sister! 💡"
+   },
+   {
+    "who": "Shoug",
+    "q": "Can we say \"Velcro, that was invented in 1941, ...\"? 🤔",
+    "o": [
+     "No: use \"which\" in non-defining clauses.",
+     "Yes, always.",
+     "Only in speaking."
+    ],
+    "a": 0,
+    "w": "No \"that\" after a comma! ✋"
+   },
+   {
+    "who": "Aseel",
+    "q": "The main advantage ___ electric cars is that they are clean ⚡",
+    "o": [
+     "of",
+     "for",
+     "with"
+    ],
+    "a": 0,
+    "w": "advantage OF. 🔌"
+   },
+   {
+    "who": "Bayan",
+    "q": "The problem ___ deepfakes is that we can't trust videos 😬",
+    "o": [
+     "with",
+     "of",
+     "in"
+    ],
+    "a": 0,
+    "w": "problem WITH. 🎭"
+   },
+   {
+    "who": "Shoug",
+    "q": "Girls ✍️ what are the three parts of an introduction?",
+    "o": [
+     "hook, background information, thesis statement",
+     "title, body, conclusion",
+     "question, answer, example"
+    ],
+    "a": 0,
+    "w": "Hook ➜ background ➜ thesis. 🚀"
+   },
+   {
+    "who": "Aseel",
+    "q": "Where does the thesis statement usually go? 🎯",
+    "o": [
+     "at the end of the introduction",
+     "at the start of the conclusion",
+     "in the middle of body paragraph 2"
+    ],
+    "a": 0,
+    "w": "Last sentence of the introduction. 💜"
+   },
+   {
+    "who": "Bayan",
+    "q": "Last one! Which is the best thesis? 🤔",
+    "o": [
+     "Smart homes save time and energy, but they may threaten our privacy.",
+     "Smart homes are houses.",
+     "I like smart homes very much!!!"
+    ],
+    "a": 0,
+    "w": "Topic + both sides of the argument. ⚖️"
+   }
+  ]
  }
 };
