@@ -2502,32 +2502,33 @@ const TICKETS = {
   "qs": [
    {
     "who": "Omar",
-    "q": "Team ⛏️ \"a person whose job is looking for gold\" is a ...",
+    "q": "Team ⛏️ a ___ is a person whose job is looking for gold.",
     "o": [
      "prospector",
-     "shovel",
-     "gold pan"
+     "jeweller",
+     "banker"
     ],
     "a": 0,
     "w": "A prospector. ⛏️"
    },
    {
     "who": "Lina",
-    "q": "True or false? \"Looking for gold is easy.\"",
+    "q": "Why does Vince prefer his new job?",
     "o": [
-     "False",
-     "True"
+     "He loves it, even with less money.",
+     "He earns much more money now.",
+     "His old office closed."
     ],
     "a": 0,
-    "w": "False: it is difficult work. 💪"
+    "w": "He loves it: money is not everything! 💛"
    },
    {
     "who": "Faisal",
     "q": "Who taught Vince how to find gold?",
     "o": [
      "a man he met",
-     "his father",
-     "a teacher"
+     "a course in Australia",
+     "his father"
     ],
     "a": 0,
     "w": "A man he met: another prospector. 🤝"
@@ -2538,32 +2539,32 @@ const TICKETS = {
     "o": [
      "about £12,000 a year",
      "about £50,000 a year",
-     "about £200 a year"
+     "about £1,200 a year"
     ],
     "a": 0,
     "w": "About £12,000 a year. 🪙"
    },
    {
     "who": "Lina",
-    "q": "Gold is at the bottom of the river because it is ...",
+    "q": "He found \"£200 worth of gold\". This means …",
     "o": [
-     "heavy",
-     "light",
-     "pure"
+     "he can sell it for about £200",
+     "he paid £200 for it",
+     "it weighs 200 grams"
     ],
     "a": 0,
-    "w": "Heavy! 🌊"
+    "w": "Worth = how much money it is. 💷"
    },
    {
     "who": "Faisal",
-    "q": "\"not able to see\" =",
+    "q": "Which sentence uses \"blind\" correctly?",
     "o": [
-     "blind",
-     "brave",
-     "incredible"
+     "My grandfather is blind, so he listens to audiobooks.",
+     "My grandfather is blind, so he reads small books.",
+     "My grandfather is blind because he wears glasses."
     ],
     "a": 0,
-    "w": "Blind. 👁️"
+    "w": "Audiobooks: he cannot see at all. 🎧"
    },
    {
     "who": "Omar",
@@ -2571,10 +2572,10 @@ const TICKETS = {
     "o": [
      "inspired",
      "respected",
-     "operated"
+     "admired"
     ],
     "a": 0,
-    "w": "Inspired! 💡"
+    "w": "Inspire someone TO do something. 💡"
    },
    {
     "who": "Lina",
@@ -2582,7 +2583,7 @@ const TICKETS = {
     "o": [
      "talented",
      "talent",
-     "talenting"
+     "talently"
     ],
     "a": 0,
     "w": "Talented: talent → talented. ⭐"
@@ -2590,8 +2591,7 @@ const TICKETS = {
    {
     "w": "Gold medal teamwork! See you tomorrow! 🏆⛏️"
    }
-  ],
-  "gav": "⛏️"
+  ]
  },
  "p1u7-d2": {
   "cls": "PSE 1B",
@@ -2622,57 +2622,58 @@ const TICKETS = {
   "qs": [
    {
     "who": "Omar",
-    "q": "Team 🦇 skimming means reading …",
+    "q": "Team 🦇 you have 60 seconds and a long article. What do you read first?",
     "o": [
-     "quickly, for the general idea",
-     "every word slowly",
-     "only the last sentence"
+     "the title, the photos and the first sentences",
+     "the last paragraph only",
+     "every word of paragraph 1"
     ],
     "a": 0,
-    "w": "Quickly, for the general idea. ⚡"
+    "w": "Skim: title, photos, first sentences. ⚡"
    },
    {
     "who": "Lina",
     "q": "How did Ben \"see\" buildings?",
     "o": [
-     "with his ears, using sounds",
-     "with his hands",
-     "with special glasses"
+     "He listened to sounds that bounced off them.",
+     "He touched the walls with his hands.",
+     "He used a special camera."
     ],
     "a": 0,
-    "w": "With his ears! The sounds bounced off buildings. 👂"
+    "w": "Sounds bounced off the buildings! 👂"
    },
    {
     "who": "Faisal",
-    "q": "True or false? Ben became blind after an operation.",
+    "q": "Why did Ben become blind?",
     "o": [
-     "True",
-     "False"
+     "Doctors removed his eyes to stop the cancer.",
+     "He was born blind.",
+     "He had an accident at school."
     ],
     "a": 0,
-    "w": "True. The doctors removed his eyes. 🏥"
+    "w": "An operation to stop the cancer. 🏥"
    },
    {
     "who": "Omar",
     "q": "When did Ben learn to click?",
     "o": [
      "when he was seven",
-     "when he was two",
+     "when he was three",
      "when he was sixteen"
     ],
     "a": 0,
-    "w": "At seven. 🔊"
+    "w": "At seven. At three he heard buildings. 🔊"
    },
    {
     "who": "Lina",
-    "q": "Which animals \"see\" with sound?",
+    "q": "Ben and Daniel Kish both …",
     "o": [
-     "bats and dolphins",
-     "cats and dogs",
-     "birds and fish"
+     "used clicks and echoes to move around",
+     "were born blind",
+     "were famous athletes"
     ],
     "a": 0,
-    "w": "Bats and dolphins! 🦇🐬"
+    "w": "Clicks and echoes! 🦇"
    },
    {
     "who": "Faisal",
@@ -2687,22 +2688,22 @@ const TICKETS = {
    },
    {
     "who": "Omar",
-    "q": "\"Shout in the mountains and you hear an ___.\"",
+    "q": "Where will you hear an echo?",
     "o": [
-     "echo",
-     "operation",
-     "talent"
+     "in a big, empty hall",
+     "in a small room full of furniture",
+     "in a car with the windows closed"
     ],
     "a": 0,
-    "w": "An echo. 🏔️"
+    "w": "Big, empty spaces. 🏛️"
    },
    {
     "who": "Lina",
     "q": "Who wrote the blog post?",
     "o": [
-     "Juliet Selby, a blog writer",
+     "Juliet Selby, a blogger",
      "Ben's mother",
-     "a doctor"
+     "Ben himself"
     ],
     "a": 0,
     "w": "Juliet Selby. Look at the 'About me' box! ✍️"
@@ -2741,69 +2742,69 @@ const TICKETS = {
   "qs": [
    {
     "who": "Omar",
-    "q": "Team 💬 why did Anna write to Luis?",
+    "q": "Team 💬 what did Anna need from Luis?",
     "o": [
-     "She needed advice for an essay.",
-     "She wanted a job.",
-     "She was angry with him."
+     "ideas for her essay about a great person",
+     "help with her English grammar",
+     "the name of a famous leader"
     ],
     "a": 0,
-    "w": "Advice for her essay! ✉️"
+    "w": "Ideas for her essay! ✉️"
    },
    {
     "who": "Lina",
-    "q": "Luis thinks a great person is …",
+    "q": "For Luis, a great person is …",
     "o": [
      "famous and remembered by history",
-     "always a nurse",
-     "never a leader"
+     "kind to the people around him",
+     "a nurse or a teacher"
     ],
     "a": 0,
     "w": "Famous and remembered by history. 🏛️"
    },
    {
     "who": "Faisal",
-    "q": "Anna thinks great people are …",
+    "q": "For Anna, great people are …",
     "o": [
-     "kind and help other people",
-     "always men",
-     "always famous"
+     "kind and helpful, even if they are not famous",
+     "famous leaders and inventors",
+     "mostly men"
     ],
     "a": 0,
-    "w": "Kind and helpful. 💛"
+    "w": "Kind and helpful, famous or not. 💛"
    },
    {
     "who": "Omar",
     "q": "Who did Anna write about in the end?",
     "o": [
      "her mother",
-     "a president",
-     "an actor"
+     "a famous nurse",
+     "Luis"
     ],
     "a": 0,
     "w": "Her mother! 👩"
    },
    {
     "who": "Lina",
-    "q": "Which phrase is polite disagreement?",
+    "q": "Luis says: \"Great people are always famous.\" Which reply disagrees politely?",
     "o": [
-     "I'm sorry, but I don't agree.",
-     "You're wrong!",
+     "I see your point, but I'm not sure that's true.",
+     "You make an interesting point.",
      "That's true."
     ],
     "a": 0,
-    "w": "I'm sorry, but I don't agree. 🙂"
+    "w": "The other two agree with him! 🙂"
    },
    {
     "who": "Faisal",
     "q": "Louis Braille invented braille when he was …",
     "o": [
      "fifteen",
-     "three",
-     "ten"
+     "ten",
+     "three"
     ],
     "a": 0,
-    "w": "Fifteen! ⠃⠗⠁⠊⠇⠇⠑"
+    "w": "Fifteen! At ten he went to school in Paris. ⠃⠗⠁⠊⠇⠇⠑"
    },
    {
     "who": "Omar",
@@ -2818,14 +2819,14 @@ const TICKETS = {
    },
    {
     "who": "Lina",
-    "q": "\"He had an ___ to remove the cancer.\"",
+    "q": "Louis Braille and Ben Underwood: what is the same?",
     "o": [
-     "operation",
-     "echo",
-     "talent"
+     "Both found a new way to \"see\" or read.",
+     "Both were born blind.",
+     "Both lived in France."
     ],
     "a": 0,
-    "w": "An operation. 🏥"
+    "w": "A new way to read or \"see\". 🦇📖"
    },
    {
     "w": "Great minds think together! See you tomorrow! 🏆"
@@ -2861,58 +2862,58 @@ const TICKETS = {
   "qs": [
    {
     "who": "Omar",
-    "q": "Team 🌟 \"to care for somebody\" =",
+    "q": "Team 🌟 \"My mum is too busy to ___ my little sister.\"",
     "o": [
      "look after",
      "look at",
      "look for"
     ],
     "a": 0,
-    "w": "Look after. 🤲"
+    "w": "Look after = care for. 🤲"
    },
    {
     "who": "Lina",
-    "q": "\"He ran into a burning house. He was very ___.\"",
+    "q": "Greta protested alone at 15. Which word fits best?",
     "o": [
      "brave",
      "intelligent",
-     "lazy"
+     "reliable"
     ],
     "a": 0,
-    "w": "Brave! 🔥"
+    "w": "Brave: she did it although it was hard. 🔥"
    },
    {
     "who": "Faisal",
-    "q": "What did Jack Dorsey invent?",
+    "q": "Why does the writer respect Jack Dorsey?",
     "o": [
-     "Twitter (now X)",
-     "a phone",
-     "a football club"
+     "He changed how people use social media.",
+     "He won a big tournament.",
+     "He looks after a big family."
     ],
     "a": 0,
-    "w": "Twitter, now X. #️⃣"
+    "w": "He changed social media. #️⃣"
    },
    {
     "who": "Omar",
     "q": "How old was Greta when she protested outside parliament?",
     "o": [
      "15",
-     "10",
-     "20"
+     "18",
+     "12"
     ],
     "a": 0,
-    "w": "15. Brave! 🌍"
+    "w": "15, in 2018. 🌍"
    },
    {
     "who": "Lina",
-    "q": "Who trained the Lionesses?",
+    "q": "Why was the Lionesses' 2022 win special?",
     "o": [
-     "Sarina Wiegman",
-     "Mary Evans",
-     "Greta Thunberg"
+     "England had not won a big tournament since 1966.",
+     "It was their first match.",
+     "They played 48 teams."
     ],
     "a": 0,
-    "w": "Sarina Wiegman. ⚽"
+    "w": "Since 1966! ⚽"
    },
    {
     "who": "Faisal",
@@ -2938,14 +2939,14 @@ const TICKETS = {
    },
    {
     "who": "Lina",
-    "q": "\"Can I have a glass ___ water?\"",
+    "q": "\"Mary Evans is the mother ___ six children.\" Which word?",
     "o": [
      "of",
      "for",
-     "with"
+     "from"
     ],
     "a": 0,
-    "w": "A glass of water. 💧"
+    "w": "The mother of six children. 💡"
    },
    {
     "w": "You are all role models today! See you tomorrow! 🏆"
@@ -2985,7 +2986,7 @@ const TICKETS = {
     "o": [
      "shy",
      "calm",
-     "clever"
+     "sensible"
     ],
     "a": 0,
     "w": "Shy. 🙈"
@@ -2995,18 +2996,18 @@ const TICKETS = {
     "q": "\"She always keeps her promises. She is ___.\"",
     "o": [
      "reliable",
-     "lazy",
-     "nervous"
+     "sensible",
+     "calm"
     ],
     "a": 0,
-    "w": "Reliable. ✅"
+    "w": "Reliable: you can trust her. ✅"
    },
    {
     "who": "Faisal",
     "q": "Which adjective is negative?",
     "o": [
      "lazy",
-     "calm",
+     "patient",
      "sensible"
     ],
     "a": 0,
@@ -3025,22 +3026,22 @@ const TICKETS = {
    },
    {
     "who": "Lina",
-    "q": "Where was Hayat Sindi born?",
+    "q": "Why was London difficult for Hayat at first?",
     "o": [
-     "Makkah",
-     "London",
-     "Cambridge"
+     "She did not speak much English.",
+     "She did not like science.",
+     "She had no money for books."
     ],
     "a": 0,
-    "w": "Makkah. 🕋"
+    "w": "Her English, but she was brave. 💪"
    },
    {
     "who": "Faisal",
     "q": "Her paper tests help …",
     "o": [
      "doctors in poor countries",
-     "students in London",
-     "football teams"
+     "students at Cambridge",
+     "scientists in the Gulf"
     ],
     "a": 0,
     "w": "Doctors in poor countries. 🔬"
@@ -3062,13 +3063,613 @@ const TICKETS = {
     "o": [
      "She protested alone at 15.",
      "She is from Sweden.",
-     "She was on a magazine."
+     "She was on a magazine cover."
     ],
     "a": 0,
     "w": "She protested alone at 15. 🌍"
    },
    {
     "w": "Five days, five stars! Have a great weekend! ⭐"
+   }
+  ]
+ },
+ "p1u7-d6": {
+  "cls": "PSE 1B",
+  "day": 6,
+  "date": "Sunday 20 December 2026",
+  "title": "Think in Circles",
+  "group": "Circle Thinkers 🧠",
+  "gav": "🧠",
+  "members": [
+   "Omar",
+   "Lina",
+   "Faisal"
+  ],
+  "av": [
+   "🧠",
+   "⭕",
+   "🚫",
+   "🏁"
+  ],
+  "theme": {
+   "a": "#FCD34D",
+   "b": "#1C4A6E",
+   "c": "#A5D8FF",
+   "bg": "#06172A"
+  },
+  "intro": "{name}! 🧠 Welcome to the Circle Thinkers. 8 questions about Venn diagrams, modals and endings. Ready?",
+  "outro": "Sharp thinking, {name}! 🧠 Tomorrow you write your role model paragraph. ✍️",
+  "qs": [
+   {
+    "who": "Omar",
+    "q": "Team 🧠 in a Venn diagram, the middle shows …",
+    "o": [
+     "what both people share",
+     "what is different",
+     "the most important person"
+    ],
+    "a": 0,
+    "w": "What both people share. ⭕⭕"
+   },
+   {
+    "who": "Lina",
+    "q": "\"You ___ bring a dictionary. The teacher has some.\"",
+    "o": [
+     "don't have to",
+     "mustn't",
+     "must"
+    ],
+    "a": 0,
+    "w": "Don't have to: not necessary. You choose. 🙂"
+   },
+   {
+    "who": "Faisal",
+    "q": "\"You ___ use your phone during the test.\"",
+    "o": [
+     "mustn't",
+     "don't have to",
+     "should"
+    ],
+    "a": 0,
+    "w": "Mustn't: it is not allowed! 🚫"
+   },
+   {
+    "who": "Omar",
+    "q": "Which is correct?",
+    "o": [
+     "We had to take a test yesterday.",
+     "We musted take a test yesterday.",
+     "We must took a test yesterday."
+    ],
+    "a": 0,
+    "w": "Had to: must has no past form. ⏪"
+   },
+   {
+    "who": "Lina",
+    "q": "\"It is important ___ be kind.\"",
+    "o": [
+     "to",
+     "for",
+     "that"
+    ],
+    "a": 0,
+    "w": "It is important TO + verb. 💡"
+   },
+   {
+    "who": "Faisal",
+    "q": "A good concluding sentence …",
+    "o": [
+     "repeats the main idea in different words",
+     "adds a new, interesting idea",
+     "copies the topic sentence exactly"
+    ],
+    "a": 0,
+    "w": "Same idea, new words. 🏁"
+   },
+   {
+    "who": "Omar",
+    "q": "Which phrase starts a concluding sentence?",
+    "o": [
+     "In short, …",
+     "For example, …",
+     "First, …"
+    ],
+    "a": 0,
+    "w": "In short / In conclusion / In summary. ✍️"
+   },
+   {
+    "who": "Lina",
+    "q": "Topic: \"Hayat is a role model because she uses science to help people.\" Best ending?",
+    "o": [
+     "In short, Hayat shows that science can change lives.",
+     "Hayat also likes travelling.",
+     "In conclusion, Hayat is a role model because she uses science to help people."
+    ],
+    "a": 0,
+    "w": "Same idea, new words! 🔬"
+   },
+   {
+    "w": "Great circles, great endings! See you tomorrow! 🏁"
+   }
+  ]
+ },
+ "p1u7-d7": {
+  "cls": "PSE 1B",
+  "day": 7,
+  "date": "Monday 21 December 2026",
+  "title": "Blueprint",
+  "group": "Paragraph Builders ✍️",
+  "gav": "✍️",
+  "members": [
+   "Omar",
+   "Lina",
+   "Faisal"
+  ],
+  "av": [
+   "✍️",
+   "📐",
+   "🧭",
+   "🏁"
+  ],
+  "theme": {
+   "a": "#FB923C",
+   "b": "#1F2937",
+   "c": "#60A5FA",
+   "bg": "#0B1018"
+  },
+  "intro": "{name}! ✍️ Welcome to the Paragraph Builders. 8 questions about planning and drafting. Ready?",
+  "outro": "Solid plan, {name}! 📐 Tomorrow: edit, polish and finish. ✨",
+  "qs": [
+   {
+    "who": "Omar",
+    "q": "Team ✍️ the first sentence of a paragraph is the …",
+    "o": [
+     "topic sentence",
+     "concluding sentence",
+     "supporting sentence"
+    ],
+    "a": 0,
+    "w": "The topic sentence. 🧭"
+   },
+   {
+    "who": "Lina",
+    "q": "Which is the best topic sentence?",
+    "o": [
+     "My uncle is my role model because he is generous and reliable.",
+     "My uncle is a nice man.",
+     "My uncle got up at 5 a.m. on 3 May 2019."
+    ],
+    "a": 0,
+    "w": "Person + qualities! ✅"
+   },
+   {
+    "who": "Faisal",
+    "q": "Supporting sentences give …",
+    "o": [
+     "examples that prove the topic sentence",
+     "a new topic",
+     "the end of the paragraph"
+    ],
+    "a": 0,
+    "w": "Examples that prove it. 🔍"
+   },
+   {
+    "who": "Omar",
+    "q": "Which linker introduces an example?",
+    "o": [
+     "For example,",
+     "In short,",
+     "Finally,"
+    ],
+    "a": 0,
+    "w": "For example. 💡"
+   },
+   {
+    "who": "Lina",
+    "q": "In the model, how did Fatima show she is brave?",
+    "o": [
+     "She raised five children alone.",
+     "She owned a sewing shop.",
+     "She looks after her neighbours."
+    ],
+    "a": 0,
+    "w": "Five children alone! 💪"
+   },
+   {
+    "who": "Faisal",
+    "q": "Which sentence has a noun phrase with of?",
+    "o": [
+     "She was the owner of a small shop.",
+     "She owned a small shop.",
+     "Her shop was small."
+    ],
+    "a": 0,
+    "w": "The owner OF a small shop. 🧵"
+   },
+   {
+    "who": "Omar",
+    "q": "Finally, ___ to everyone.",
+    "o": [
+     "she is kind",
+     "she kind",
+     "is kind she"
+    ],
+    "a": 0,
+    "w": "She IS kind: never forget be! 🙂"
+   },
+   {
+    "who": "Lina",
+    "q": "Your concluding sentence should …",
+    "o": [
+     "repeat your main idea in new words",
+     "introduce a new person",
+     "list all your examples again"
+    ],
+    "a": 0,
+    "w": "Same idea, new words. 🏁"
+   },
+   {
+    "w": "Blueprints ready! See you tomorrow! 🏗️"
+   }
+  ]
+ },
+ "p1u7-d8": {
+  "cls": "PSE 1B",
+  "day": 8,
+  "date": "Tuesday 22 December 2026",
+  "title": "Polish",
+  "group": "Polish Squad ✨",
+  "gav": "✨",
+  "members": [
+   "Omar",
+   "Lina",
+   "Faisal"
+  ],
+  "av": [
+   "✨",
+   "✍️",
+   "💬",
+   "🏆"
+  ],
+  "theme": {
+   "a": "#FACC15",
+   "b": "#4C1D95",
+   "c": "#22D3EE",
+   "bg": "#12082A"
+  },
+  "intro": "{name}! ✨ Welcome to the Polish Squad. 8 questions about revising, editing and feedback. Ready?",
+  "outro": "Shining work, {name}! ✨ Tomorrow: the big Unit 7 review game. 🎮",
+  "qs": [
+   {
+    "who": "Omar",
+    "q": "Team ✨ which sentence is correct?",
+    "o": [
+     "There are many people who respect him.",
+     "They are many people who respect him.",
+     "It are many people who respect him."
+    ],
+    "a": 0,
+    "w": "There are + plural noun. ✅"
+   },
+   {
+    "who": "Lina",
+    "q": "\"She ___ everyone in her family.\"",
+    "o": [
+     "helps",
+     "help",
+     "helping"
+    ],
+    "a": 0,
+    "w": "She helps: he / she / it + -s. ✨"
+   },
+   {
+    "who": "Faisal",
+    "q": "\"He is the manager ___ a small company.\"",
+    "o": [
+     "of",
+     "for",
+     "at"
+    ],
+    "a": 0,
+    "w": "The manager of a company. 🏢"
+   },
+   {
+    "who": "Omar",
+    "q": "\"Last year she ___ work at night.\"",
+    "o": [
+     "had to",
+     "must",
+     "musted"
+    ],
+    "a": 0,
+    "w": "Had to: the past of must. ⏪"
+   },
+   {
+    "who": "Lina",
+    "q": "Which word is spelled correctly?",
+    "o": [
+     "intelligent",
+     "inteligent",
+     "intellegent"
+    ],
+    "a": 0,
+    "w": "in-tel-li-gent: double l. 📝"
+   },
+   {
+    "who": "Faisal",
+    "q": "What should you do with an off-topic sentence?",
+    "o": [
+     "remove it",
+     "move it to the conclusion",
+     "repeat it"
+    ],
+    "a": 0,
+    "w": "Remove it! ✂️"
+   },
+   {
+    "who": "Omar",
+    "q": "Revise = check …   Edit = check …",
+    "o": [
+     "content and structure · language mistakes",
+     "spelling · ideas",
+     "the title · the handwriting"
+    ],
+    "a": 0,
+    "w": "Revise ideas first, then edit language. 🔁"
+   },
+   {
+    "who": "Lina",
+    "q": "Which is the most useful peer comment?",
+    "o": [
+     "Your second example is very clear.",
+     "Good job.",
+     "Nice handwriting."
+    ],
+    "a": 0,
+    "w": "Be specific! 💬"
+   },
+   {
+    "w": "Polished and proud! See you tomorrow! 🏆"
+   }
+  ]
+ },
+ "p1u7-d9": {
+  "cls": "PSE 1B",
+  "day": 9,
+  "date": "Wednesday 23 December 2026",
+  "title": "Level Up",
+  "group": "Level Up Gamers 🎮",
+  "gav": "🎮",
+  "members": [
+   "Omar",
+   "Lina",
+   "Faisal"
+  ],
+  "av": [
+   "🎮",
+   "🏆",
+   "⚡",
+   "🌊"
+  ],
+  "theme": {
+   "a": "#84CC16",
+   "b": "#231458",
+   "c": "#F43F5E",
+   "bg": "#08081C"
+  },
+  "intro": "{name}! 🎮 Final level: 8 questions from all of Unit 7. Ready?",
+  "outro": "Level complete, {name}! 🏆 Good luck tomorrow. You are ready! 💪",
+  "qs": [
+   {
+    "who": "Omar",
+    "q": "Team 🎮 \"Nurses ___ their patients day and night.\"",
+    "o": [
+     "look after",
+     "look at",
+     "look for"
+    ],
+    "a": 0,
+    "w": "Look after = care for. 🤲"
+   },
+   {
+    "who": "Lina",
+    "q": "\"Thousands of workers ___ because their pay was low.\"",
+    "o": [
+     "went on strike",
+     "went on protest",
+     "made a strike"
+    ],
+    "a": 0,
+    "w": "Went on strike. ✊"
+   },
+   {
+    "who": "Faisal",
+    "q": "\"You ___ bring a pen: I have extra pens.\"",
+    "o": [
+     "don't have to",
+     "mustn't",
+     "must"
+    ],
+    "a": 0,
+    "w": "Don't have to: not necessary. 🖊️"
+   },
+   {
+    "who": "Omar",
+    "q": "Which is correct?",
+    "o": [
+     "the director of the hospital",
+     "the director the hospital",
+     "the hospital director of"
+    ],
+    "a": 0,
+    "w": "The director OF the hospital. 🏥"
+   },
+   {
+    "who": "Lina",
+    "q": "Why did Boyan Slat start The Ocean Cleanup?",
+    "o": [
+     "He saw more plastic than fish in the sea.",
+     "He wanted to build water rockets.",
+     "His university asked him to."
+    ],
+    "a": 0,
+    "w": "More plastic than fish! 🌊"
+   },
+   {
+    "who": "Faisal",
+    "q": "Why did the UN give Boyan an award?",
+    "o": [
+     "His idea can help the environment.",
+     "He was the best student at university.",
+     "He set a rocket world record."
+    ],
+    "a": 0,
+    "w": "His idea can help the planet. 🌍"
+   },
+   {
+    "who": "Omar",
+    "q": "Best concluding sentence for a paragraph about Boyan?",
+    "o": [
+     "In short, Boyan shows that one young person's idea can help the planet.",
+     "Boyan also likes rockets.",
+     "Boyan is a man from the Netherlands."
+    ],
+    "a": 0,
+    "w": "Same idea, new words. 🏁"
+   },
+   {
+    "who": "Lina",
+    "q": "In a True / False question, first you should …",
+    "o": [
+     "underline the key word",
+     "read the whole text twice",
+     "guess quickly"
+    ],
+    "a": 0,
+    "w": "Underline the key word! 🔍"
+   },
+   {
+    "w": "Game over, you win! Good luck tomorrow! 🏆"
+   }
+  ]
+ },
+ "p1u7-d10": {
+  "cls": "PSE 1B",
+  "day": 10,
+  "date": "Thursday 24 December 2026",
+  "title": "Show What You Know",
+  "group": "Unit 7 Graduates 🌙",
+  "gav": "🌙",
+  "members": [
+   "Omar",
+   "Lina",
+   "Faisal"
+  ],
+  "av": [
+   "🌙",
+   "🚀",
+   "🏆",
+   "📈"
+  ],
+  "theme": {
+   "a": "#6EE7B7",
+   "b": "#0E3B44",
+   "c": "#CBD5E1",
+   "bg": "#04161A"
+  },
+  "intro": "{name}! 🌙 Unit 7 is done. 8 last questions, then we fly to Unit 8. Ready?",
+  "outro": "Unit 7 complete, {name}! 🏆 Next stop: the universe. 🚀",
+  "qs": [
+   {
+    "who": "Omar",
+    "q": "Team 🌙 Unit 7 is finished! Which person used echoes to \"see\"?",
+    "o": [
+     "Ben Underwood",
+     "Louis Braille",
+     "Jack Dorsey"
+    ],
+    "a": 0,
+    "w": "Ben Underwood. 🦇"
+   },
+   {
+    "who": "Lina",
+    "q": "Who looked for gold in rivers?",
+    "o": [
+     "Vince",
+     "Boyan Slat",
+     "Daniel Kish"
+    ],
+    "a": 0,
+    "w": "Vince the prospector. ⛏️"
+   },
+   {
+    "who": "Faisal",
+    "q": "\"You ___ cheat in a test.\"",
+    "o": [
+     "mustn't",
+     "don't have to",
+     "should"
+    ],
+    "a": 0,
+    "w": "Mustn't: not allowed! 🚫"
+   },
+   {
+    "who": "Omar",
+    "q": "A good paragraph has …",
+    "o": [
+     "a topic sentence, supporting sentences and a concluding sentence",
+     "only examples",
+     "three topic sentences"
+    ],
+    "a": 0,
+    "w": "TS + SS + CS. 🧱"
+   },
+   {
+    "who": "Lina",
+    "q": "After a test, the best thing to do is …",
+    "o": [
+     "find my mistakes and learn from them",
+     "forget about it",
+     "only check my score"
+    ],
+    "a": 0,
+    "w": "Learn from mistakes! 📈"
+   },
+   {
+    "who": "Faisal",
+    "q": "Which is a good target?",
+    "o": [
+     "I will check every sentence for a verb.",
+     "I will be better.",
+     "I will try."
+    ],
+    "a": 0,
+    "w": "Specific targets work! 🎯"
+   },
+   {
+    "who": "Omar",
+    "q": "Unit 8 is about …",
+    "o": [
+     "the universe",
+     "the ocean",
+     "business"
+    ],
+    "a": 0,
+    "w": "The universe! 🚀"
+   },
+   {
+    "who": "Lina",
+    "q": "An astronaut is a person who …",
+    "o": [
+     "travels in space",
+     "studies plants",
+     "builds houses"
+    ],
+    "a": 0,
+    "w": "Travels in space. 👩‍🚀"
+   },
+   {
+    "w": "Unit 7 graduates! Next: the universe! 🚀"
    }
   ]
  }
