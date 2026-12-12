@@ -4011,5 +4011,683 @@ const TICKETS = {
     "w": "You are a real label detective! See you tomorrow 💙"
    }
   ]
+ },
+ "u7-d4": {
+  "cls": "PSE 2B",
+  "day": 4,
+  "date": "Wednesday 16 December 2026",
+  "title": "Fact or Opinion?",
+  "group": "Couture Detectives ⚖️",
+  "members": [
+   "Maha",
+   "Joud",
+   "Lama"
+  ],
+  "theme": {
+   "a": "#E8A9CF",
+   "b": "#9B3D7E",
+   "c": "#E8B4A0",
+   "bg": "#22091C"
+  },
+  "intro": "Hiii {name} ⚖️ fact or opinion? We need your detective brain for 8 questions!",
+  "outro": "Done, {name}! 🎉 Tomorrow: the strongest arguments 💪",
+  "qs": [
+   {
+    "who": "Maha",
+    "q": "Girls ⚖️ which one is a FACT?",
+    "o": [
+     "A fire in a Dhaka factory killed 117 people in 2012.",
+     "Designer labels are a waste of money.",
+     "Silk is the most elegant textile."
+    ],
+    "a": 0,
+    "w": "Date + number = you can check it ✅"
+   },
+   {
+    "who": "Joud",
+    "q": "\"I believe it is harmful.\" The words that show an opinion are …",
+    "o": [
+     "I believe, harmful",
+     "it is",
+     "there are none"
+    ],
+    "a": 0,
+    "w": "Opinion signals 🕵️‍♀️"
+   },
+   {
+    "who": "Lama",
+    "q": "\"Thrifting will be more popular next year.\" This is …",
+    "o": [
+     "an opinion: a prediction we cannot check yet",
+     "a fact",
+     "a statistic"
+    ],
+    "a": 0,
+    "w": "The future cannot be proved yet 🔮"
+   },
+   {
+    "who": "Maha",
+    "q": "Synthesizing means …",
+    "o": [
+     "joining ideas from two or more texts",
+     "translating a text",
+     "copying the main idea"
+    ],
+    "a": 0,
+    "w": "Reading 1 + Reading 2 = synthesis 🧩"
+   },
+   {
+    "who": "Joud",
+    "q": "Zara and H&M try to win the same customers. They are …",
+    "o": [
+     "competitors",
+     "suppliers",
+     "designer labels"
+    ],
+    "a": 0,
+    "w": "Competitors 🏆"
+   },
+   {
+    "who": "Lama",
+    "q": "The company that sells cotton to the factory is the …",
+    "o": [
+     "supplier",
+     "competitor",
+     "consumer"
+    ],
+    "a": 0,
+    "w": "Supplier = sells to another company 🚚"
+   },
+   {
+    "who": "Maha",
+    "q": "Which is the STRONGEST argument?",
+    "o": [
+     "One cotton T-shirt needs about 2,700 litres of water (WWF).",
+     "Everybody knows fashion is bad.",
+     "I don't like fast fashion."
+    ],
+    "a": 0,
+    "w": "Statistic + source 💪"
+   },
+   {
+    "who": "Joud",
+    "q": "Last one! \"Supporters claim that outsourcing helps local economies.\" This is …",
+    "o": [
+     "a counter-argument (the other side)",
+     "the writer's main argument",
+     "a personal experience"
+    ],
+    "a": 0,
+    "w": "Counter-argument! See you tomorrow 💜"
+   },
+   {
+    "w": "Facts checked, opinions spotted! See you tomorrow 💜"
+   }
+  ]
+ },
+ "u7-d5": {
+  "cls": "PSE 2B",
+  "day": 5,
+  "date": "Thursday 17 December 2026",
+  "title": "Make It Strong",
+  "group": "Evidence Queens 💎",
+  "members": [
+   "Maha",
+   "Joud",
+   "Lama"
+  ],
+  "theme": {
+   "a": "#B8D4A3",
+   "b": "#A87B1E",
+   "c": "#E9C46A",
+   "bg": "#1E241D"
+  },
+  "intro": "Hiii {name} 💎 last chat of the week! 8 questions about evidence, help us pleeease!",
+  "outro": "Done, {name}! 🎉 Have a lovely weekend. Sunday: grammar for writing ✍️",
+  "qs": [
+   {
+    "who": "Maha",
+    "q": "Girls 💎 \"One study of 15 countries found that workers earn less than 40% …\" This is a …",
+    "o": [
+     "statistic",
+     "personal experience",
+     "quotation"
+    ],
+    "a": 0,
+    "w": "Numbers = statistic 📊"
+   },
+   {
+    "who": "Joud",
+    "q": "\"When I visited a factory, the noise was very loud.\" Type of evidence?",
+    "o": [
+     "personal experience",
+     "expert opinion",
+     "statistic"
+    ],
+    "a": 0,
+    "w": "The writer saw it herself 👀"
+   },
+   {
+    "who": "Lama",
+    "q": "Which type uses someone's exact words?",
+    "o": [
+     "a quotation",
+     "a fact",
+     "an example"
+    ],
+    "a": 0,
+    "w": "Quotation marks “ ” 💬"
+   },
+   {
+    "who": "Maha",
+    "q": "\"Fashion creates new jobs.\" Is this argument for or against the fashion industry?",
+    "o": [
+     "for",
+     "against",
+     "neither"
+    ],
+    "a": 0,
+    "w": "Jobs = a good thing 👍"
+   },
+   {
+    "who": "Joud",
+    "q": "In Ex 5, which side was stronger?",
+    "o": [
+     "the arguments against the fashion industry",
+     "the arguments for the fashion industry",
+     "both are the same"
+    ],
+    "a": 0,
+    "w": "Safety, children, the planet 🌍"
+   },
+   {
+    "who": "Lama",
+    "q": "The best evidence for \"pays overseas workers badly\" is …",
+    "o": [
+     "many earn less than €100 a month for 14-hour days",
+     "my friend likes cheap clothes",
+     "Zara has many shops"
+    ],
+    "a": 0,
+    "w": "Strong and relevant 💪"
+   },
+   {
+    "who": "Maha",
+    "q": "Which sentence gives the OTHER side?",
+    "o": [
+     "Supporters claim that these jobs pay more than farm work.",
+     "For example, many work 14 hours a day.",
+     "One reason is that it pays badly."
+    ],
+    "a": 0,
+    "w": "Supporters claim = counter-argument 🙌"
+   },
+   {
+    "who": "Joud",
+    "q": "Last one! After the counter-argument, the writer should …",
+    "o": [
+     "answer it: \"However, …\"",
+     "stop the paragraph",
+     "agree with it"
+    ],
+    "a": 0,
+    "w": "Always answer the other side! Have a lovely weekend 💚"
+   },
+   {
+    "w": "Strong arguments only! See you Sunday 💚"
+   }
+  ]
+ },
+ "u7-d6": {
+  "cls": "PSE 2B",
+  "day": 6,
+  "date": "Sunday 20 December 2026",
+  "title": "Stitch It Together",
+  "group": "Stitch Sisters 🧵",
+  "members": [
+   "Maha",
+   "Joud",
+   "Lama"
+  ],
+  "theme": {
+   "a": "#F0B6C2",
+   "b": "#B04A63",
+   "c": "#E8E8EC",
+   "bg": "#141416"
+  },
+  "intro": "Hiii {name} 🧵 grammar time! 8 questions about joining ideas, help us pleeease!",
+  "outro": "Done, {name}! 🎉 Tomorrow: the other side + planning our essay 📝",
+  "qs": [
+   {
+    "who": "Maha",
+    "q": "Girls 🧵 \"____ the low wages, many people want these jobs.\" Which one?",
+    "o": [
+     "In spite of",
+     "Because of",
+     "Instead of"
+    ],
+    "a": 0,
+    "w": "Contrast! Surprising, right? 😮"
+   },
+   {
+    "who": "Joud",
+    "q": "Which sentence is correct?",
+    "o": [
+     "Instead of buying new clothes, try thrifting.",
+     "Instead of buy new clothes, try thrifting.",
+     "Instead to buy new clothes, try thrifting."
+    ],
+    "a": 0,
+    "w": "Instead of + -ing ✨"
+   },
+   {
+    "who": "Lama",
+    "q": "\"Apart from perfume, I don't use designer products.\" So she …",
+    "o": [
+     "uses designer perfume only",
+     "never uses designer perfume",
+     "uses all designer products"
+    ],
+    "a": 0,
+    "w": "Perfume is the exception 💐"
+   },
+   {
+    "who": "Maha",
+    "q": "Best way to join: \"Workers earn little. Labour is cheap.\"",
+    "o": [
+     "Workers earn little due to cheap labour.",
+     "Workers earn little due to labour is cheap.",
+     "Workers earn little in spite of cheap labour."
+    ],
+    "a": 0,
+    "w": "Due to + noun 🧠"
+   },
+   {
+    "who": "Joud",
+    "q": "A topic sentence …",
+    "o": [
+     "gives the argument of the paragraph",
+     "gives a statistic",
+     "ends the essay"
+    ],
+    "a": 0,
+    "w": "Argument first, evidence after 💪"
+   },
+   {
+    "who": "Lama",
+    "q": "After the topic sentence comes …",
+    "o": [
+     "the evidence",
+     "the thesis",
+     "the conclusion"
+    ],
+    "a": 0,
+    "w": "Evidence supports it 📊"
+   },
+   {
+    "who": "Maha",
+    "q": "Which is the best topic sentence?",
+    "o": [
+     "Another serious problem is the damage fast fashion does to the environment.",
+     "One T-shirt needs 2,700 litres of water.",
+     "I like fashion."
+    ],
+    "a": 0,
+    "w": "General + one argument ✅"
+   },
+   {
+    "who": "Joud",
+    "q": "Last one! \"In addition to creating jobs, fashion brings investment.\" The preposition shows …",
+    "o": [
+     "addition",
+     "contrast",
+     "exception"
+    ],
+    "a": 0,
+    "w": "Adding ideas ➕ See you tomorrow 💕"
+   },
+   {
+    "w": "Perfect stitches! See you tomorrow 🤍"
+   }
+  ]
+ },
+ "u7-d7": {
+  "cls": "PSE 2B",
+  "day": 7,
+  "date": "Monday 21 December 2026",
+  "title": "The Other Side",
+  "group": "Balance Club ⚖️",
+  "members": [
+   "Maha",
+   "Joud",
+   "Lama"
+  ],
+  "theme": {
+   "a": "#E9CD8F",
+   "b": "#0F7A60",
+   "c": "#A8E6CF",
+   "bg": "#061F19"
+  },
+  "intro": "Hiii {name} ⚖️ 8 questions about the other side and cohesion, help us pleeease!",
+  "outro": "Done, {name}! 🎉 Tomorrow is ESSAY DAY ✍️ bring your plan!",
+  "qs": [
+   {
+    "who": "Maha",
+    "q": "Girls 💚 \"____ of fast fashion are against it.\" Which word?",
+    "o": [
+     "Critics",
+     "Supporters",
+     "Consumers"
+    ],
+    "a": 0,
+    "w": "Critics are against ✋"
+   },
+   {
+    "who": "Joud",
+    "q": "Which sentence presents the OTHER side?",
+    "o": [
+     "Supporters argue that the industry creates jobs.",
+     "I believe the industry is harmful.",
+     "For example, workers earn €100."
+    ],
+    "a": 0,
+    "w": "Supporters argue = the other side 🙌"
+   },
+   {
+    "who": "Lama",
+    "q": "\"They point out that outsourcing ____ a central role in developing economies.\"",
+    "o": [
+     "plays",
+     "leads",
+     "is"
+    ],
+    "a": 0,
+    "w": "plays a central role in ✨"
+   },
+   {
+    "who": "Maha",
+    "q": "\"Shoppers wear clothes a few times. ____ creates huge waste.\" Which word?",
+    "o": [
+     "This",
+     "These",
+     "They"
+    ],
+    "a": 0,
+    "w": "This = the whole idea 🧠"
+   },
+   {
+    "who": "Joud",
+    "q": "\"Customers throw away the old ____.\" (= clothes)",
+    "o": [
+     "ones",
+     "one",
+     "it"
+    ],
+    "a": 0,
+    "w": "ones = plural noun 👗"
+   },
+   {
+    "who": "Lama",
+    "q": "Where does the thesis statement go?",
+    "o": [
+     "at the end of the introduction",
+     "in the conclusion only",
+     "in the middle of body paragraph 2"
+    ],
+    "a": 0,
+    "w": "End of the intro 📍"
+   },
+   {
+    "who": "Maha",
+    "q": "Each body paragraph has …",
+    "o": [
+     "an argument, evidence, a counter-argument and your answer",
+     "only a quotation",
+     "only your feelings"
+    ],
+    "a": 0,
+    "w": "The full recipe 🍰"
+   },
+   {
+    "who": "Joud",
+    "q": "Last one! A good thesis has …",
+    "o": [
+     "your position and your main reasons",
+     "a question only",
+     "a statistic only"
+    ],
+    "a": 0,
+    "w": "Position + reasons. Essay day tomorrow! 💪💚"
+   },
+   {
+    "w": "Balanced and cohesive! See you tomorrow 💚"
+   }
+  ]
+ },
+ "u7-d8": {
+  "cls": "PSE 2B",
+  "day": 8,
+  "date": "Tuesday 22 December 2026",
+  "title": "Runway Ready",
+  "group": "Runway Writers 💖",
+  "members": [
+   "Maha",
+   "Joud",
+   "Lama"
+  ],
+  "theme": {
+   "a": "#FF6FB0",
+   "b": "#8E1F5B",
+   "c": "#B78CFF",
+   "bg": "#1C0716"
+  },
+  "intro": "Hiii {name} 💖 we survived essay day!! 8 questions, help us pleeease!",
+  "outro": "Done, {name}! 🎉 Tomorrow: the big review before Thursday 📚",
+  "qs": [
+   {
+    "who": "Maha",
+    "q": "Girls 💖 which is the strongest thesis?",
+    "o": [
+     "Although the industry creates jobs, I believe it is harmful because it pays workers badly and damages the planet.",
+     "The fashion industry is very big.",
+     "Is fashion harmful?"
+    ],
+    "a": 0,
+    "w": "Position + reasons + the other side 💅"
+   },
+   {
+    "who": "Joud",
+    "q": "How many words should our essay have?",
+    "o": [
+     "250–300",
+     "100–150",
+     "500–600"
+    ],
+    "a": 0,
+    "w": "250–300, four paragraphs 📏"
+   },
+   {
+    "who": "Lama",
+    "q": "The task checklist is about …",
+    "o": [
+     "content and structure",
+     "spelling only",
+     "handwriting"
+    ],
+    "a": 0,
+    "w": "Ideas and organisation first 🧱"
+   },
+   {
+    "who": "Maha",
+    "q": "A conclusion should NOT have …",
+    "o": [
+     "new arguments",
+     "a summary",
+     "a strong final statement"
+    ],
+    "a": 0,
+    "w": "No new ideas at the end! 🙅‍♀️"
+   },
+   {
+    "who": "Joud",
+    "q": "Which feedback is the most useful?",
+    "o": [
+     "Your evidence in paragraph 2 is strong, but add a number to paragraph 1.",
+     "Good job!",
+     "I don't like it."
+    ],
+    "a": 0,
+    "w": "Specific and kind 💝"
+   },
+   {
+    "who": "Lama",
+    "q": "Correct it: \"Supporters argues that fashion creates jobs.\"",
+    "o": [
+     "Supporters argue that fashion creates jobs.",
+     "Supporters arguing that fashion creates jobs.",
+     "Supporters argues that fashion create jobs."
+    ],
+    "a": 0,
+    "w": "Plural subject → argue ✔️"
+   },
+   {
+    "who": "Maha",
+    "q": "Correct it: \"The industry has a negative impact in the environment.\"",
+    "o": [
+     "a negative impact on the environment",
+     "a negative impact at the environment",
+     "a negative impact for the environment"
+    ],
+    "a": 0,
+    "w": "impact ON ✨"
+   },
+   {
+    "who": "Joud",
+    "q": "Last one! \"Instead of buy new clothes …\" The mistake is …",
+    "o": [
+     "the word form: buying",
+     "the spelling of clothes",
+     "nothing"
+    ],
+    "a": 0,
+    "w": "Instead of + -ing! Review day tomorrow 💜"
+   },
+   {
+    "w": "Your essay is runway ready! See you tomorrow 💖"
+   }
+  ]
+ },
+ "u7-d9": {
+  "cls": "PSE 2B",
+  "day": 9,
+  "date": "Wednesday 23 December 2026",
+  "title": "Final Fitting",
+  "group": "Ready Queens 👑",
+  "members": [
+   "Maha",
+   "Joud",
+   "Lama"
+  ],
+  "theme": {
+   "a": "#FFC1A1",
+   "b": "#2F4FC4",
+   "c": "#A9B8FF",
+   "bg": "#0A1033"
+  },
+  "intro": "Hiii {name} 👑 last chat before the assessment! 8 questions, help us pleeease!",
+  "outro": "Done, {name}! 🎉 You are READY for tomorrow 💙",
+  "qs": [
+   {
+    "who": "Maha",
+    "q": "Girls 👑 last review! \"The ____ of clothes has doubled.\" (consume)",
+    "o": [
+     "consumption",
+     "consumer",
+     "consume"
+    ],
+    "a": 0,
+    "w": "Noun = consumption 📈"
+   },
+   {
+    "who": "Joud",
+    "q": "A company that sells cotton to a factory is a …",
+    "o": [
+     "supplier",
+     "competitor",
+     "consumer"
+    ],
+    "a": 0,
+    "w": "Supplier 🚚"
+   },
+   {
+    "who": "Lama",
+    "q": "\"Renting is popular with men.\" The text …",
+    "o": [
+     "does not say",
+     "says it is true",
+     "says it is false"
+    ],
+    "a": 0,
+    "w": "No line = DNS 🙅‍♀️"
+   },
+   {
+    "who": "Maha",
+    "q": "\"Renting is a smart choice for special occasions.\" This is …",
+    "o": [
+     "an opinion",
+     "a fact",
+     "a statistic"
+    ],
+    "a": 0,
+    "w": "\"smart\" = judgement 💭"
+   },
+   {
+    "who": "Joud",
+    "q": "\"____ the high price, she bought the bag.\"",
+    "o": [
+     "In spite of",
+     "Because of",
+     "Instead of"
+    ],
+    "a": 0,
+    "w": "Contrast ✨"
+   },
+   {
+    "who": "Lama",
+    "q": "\"Supporters of renting ____ that it saves money.\"",
+    "o": [
+     "argue",
+     "argues",
+     "arguing"
+    ],
+    "a": 0,
+    "w": "Plural → argue 💡"
+   },
+   {
+    "who": "Maha",
+    "q": "\"Critics point out that rental dresses must be cleaned with chemicals.\" This is a …",
+    "o": [
+     "counter-argument",
+     "thesis",
+     "final statement"
+    ],
+    "a": 0,
+    "w": "The other side 🙌"
+   },
+   {
+    "who": "Joud",
+    "q": "Last one! In the writing part tomorrow, first you should …",
+    "o": [
+     "plan for 5 minutes",
+     "start writing immediately",
+     "write the conclusion first"
+    ],
+    "a": 0,
+    "w": "Plan first. Good luck tomorrow!! 💙👑"
+   },
+   {
+    "w": "Good luck tomorrow, girls! 🍀💙"
+   }
+  ]
  }
 };
