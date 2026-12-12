@@ -2831,5 +2831,125 @@ const TICKETS = {
     "w": "Great minds think together! See you tomorrow! 🏆"
    }
   ]
+ },
+ "p1u7-d4": {
+  "cls": "PSE 1B",
+  "day": 4,
+  "date": "Wednesday 16 December 2026",
+  "title": "Role Models",
+  "group": "Role Model Crew 🌟",
+  "gav": "🌟",
+  "members": [
+   "Omar",
+   "Lina",
+   "Faisal"
+  ],
+  "av": [
+   "🌟",
+   "⚽",
+   "🌍",
+   "#️⃣"
+  ],
+  "theme": {
+   "a": "#A3E635",
+   "b": "#047857",
+   "c": "#0EA5E9",
+   "bg": "#03140E"
+  },
+  "intro": "{name}! 🌟 Welcome to the Role Model Crew. 8 questions about the profiles and \"of\". Ready?",
+  "outro": "Top work, {name}! 🌟 Tomorrow: adjectives to describe people. 😊",
+  "qs": [
+   {
+    "who": "Omar",
+    "q": "Team 🌟 \"to care for somebody\" =",
+    "o": [
+     "look after",
+     "look at",
+     "look for"
+    ],
+    "a": 0,
+    "w": "Look after. 🤲"
+   },
+   {
+    "who": "Lina",
+    "q": "\"He ran into a burning house. He was very ___.\"",
+    "o": [
+     "brave",
+     "intelligent",
+     "lazy"
+    ],
+    "a": 0,
+    "w": "Brave! 🔥"
+   },
+   {
+    "who": "Faisal",
+    "q": "What did Jack Dorsey invent?",
+    "o": [
+     "Twitter (now X)",
+     "a phone",
+     "a football club"
+    ],
+    "a": 0,
+    "w": "Twitter, now X. #️⃣"
+   },
+   {
+    "who": "Omar",
+    "q": "How old was Greta when she protested outside parliament?",
+    "o": [
+     "15",
+     "10",
+     "20"
+    ],
+    "a": 0,
+    "w": "15. Brave! 🌍"
+   },
+   {
+    "who": "Lina",
+    "q": "Who trained the Lionesses?",
+    "o": [
+     "Sarina Wiegman",
+     "Mary Evans",
+     "Greta Thunberg"
+    ],
+    "a": 0,
+    "w": "Sarina Wiegman. ⚽"
+   },
+   {
+    "who": "Faisal",
+    "q": "Which is correct?",
+    "o": [
+     "the director of the school",
+     "the director the school",
+     "the school director of"
+    ],
+    "a": 0,
+    "w": "The director OF the school. ✅"
+   },
+   {
+    "who": "Omar",
+    "q": "\"Riyadh is ___ Saudi Arabia.\"",
+    "o": [
+     "the capital of",
+     "capital",
+     "the capital"
+    ],
+    "a": 0,
+    "w": "The capital of Saudi Arabia. 🇸🇦"
+   },
+   {
+    "who": "Lina",
+    "q": "\"Can I have a glass ___ water?\"",
+    "o": [
+     "of",
+     "for",
+     "with"
+    ],
+    "a": 0,
+    "w": "A glass of water. 💧"
+   },
+   {
+    "w": "You are all role models today! See you tomorrow! 🏆"
+   }
+  ]
  }
 };
