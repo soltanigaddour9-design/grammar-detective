@@ -68,6 +68,7 @@ footer { position: relative; z-index: 2; padding: 8px 10px calc(10px + env(safe-
 <script src="tickets.js"></script>
 <script>
 const P = new URLSearchParams(location.search), id = P.get('t'), TK = TICKETS[id];
+if (TK) { TK.fin = TK.qs.filter(q => !q.q).map(q => q.w).filter(Boolean); TK.qs = TK.qs.filter(q => q.q); }
 const TOPIC = 'https://ntfy.sh/gd-chat-h7q3x9m2kp' + (P.get('room') ? '-' + P.get('room').replace(/[^a-z0-9]/gi, '').slice(0, 12) : '');
 const $ = s => document.querySelector(s), esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const wait = ms => new Promise(r => setTimeout(r, ms));
@@ -121,6 +122,7 @@ async function run(name) {
   $('#hint').textContent = 'Chat complete! Show this screen to your teacher.';
   const first = tries.filter(x => x === 1).length; send({ e: 'done', score: first, tries });
   await typing(TK.members[TK.members.length - 1], 700); friend(TK.members[TK.members.length - 1], esc(TK.outro.replace('{name}', name)));
+  for (const f of (TK.fin || [])) { await typing(TK.members[0], 600); friend(TK.members[0], esc(f)); }
   const c = document.createElement('div'); c.className = 'row'; c.style.justifyContent = 'center';
   c.innerHTML = `<div class="card" style="margin:10px 0"><div class="big">${first >= 7 ? '🏆' : first >= 5 ? '🌟' : '💪'}</div><div class="score">${first} / ${TK.qs.length}</div><p>right on the first try, ${esc(name)}</p><div class="res">${tries.map((x, k) => `<span class="${x === 1 ? 'g1' : x === 2 ? 'g2' : 'g3'}" title="Q${k + 1}: ${x} tries">${k + 1}</span>`).join('')}</div><p style="font-size:13px">green = first try · amber = second · red = more</p></div>`;
   $('#chat').appendChild(c); $('#chat').scrollTop = 1e9;

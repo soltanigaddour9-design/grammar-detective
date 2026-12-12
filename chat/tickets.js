@@ -3672,5 +3672,344 @@ const TICKETS = {
     "w": "Unit 7 graduates! Next: the universe! 🚀"
    }
   ]
+ },
+ "u7-d1": {
+  "cls": "PSE 2B",
+  "day": 1,
+  "date": "Sunday 13 December 2026",
+  "title": "The Atelier",
+  "group": "Atelier Girls ✂️",
+  "members": [
+   "Maha",
+   "Joud",
+   "Lama"
+  ],
+  "theme": {
+   "a": "#F6B8A8",
+   "b": "#C2563E",
+   "c": "#FFD9A8",
+   "bg": "#2B1216"
+  },
+  "intro": "Hiii {name} ✂️ we are revising the Savile Row video for tomorrow. 8 questions, help us pleeease!",
+  "outro": "Done, {name}! 🎉 Tomorrow: thrifting. Bring your opinion 🛍️",
+  "qs": [
+   {
+    "who": "Maha",
+    "q": "Girls 🧵 why is Savile Row famous?",
+    "o": [
+     "It sells expensive, handmade men's suits.",
+     "It is the biggest clothes factory in London.",
+     "It sells cheap second-hand clothes."
+    ],
+    "a": 0,
+    "w": "Handmade suits, 50+ hours each! ✂️"
+   },
+   {
+    "who": "Joud",
+    "q": "Wait, so Kathryn Sargent is important because …",
+    "o": [
+     "she is the first female Master Tailor on Savile Row",
+     "she was the first woman to work on Savile Row",
+     "she makes clothes for women only"
+    ],
+    "a": 0,
+    "w": "First female MASTER tailor. Women always worked there! 💅"
+   },
+   {
+    "who": "Lama",
+    "q": "Before watching we looked at photos and guessed. This skill is called …",
+    "o": [
+     "predicting from visuals",
+     "scanning for numbers",
+     "summarizing"
+    ],
+    "a": 0,
+    "w": "Predicting! Your brain gets ready 🧠✨"
+   },
+   {
+    "who": "Maha",
+    "q": "\"She made it to the top\" means she …",
+    "o": [
+     "became very successful in her work",
+     "climbed to the top floor",
+     "made a very expensive suit"
+    ],
+    "a": 0,
+    "w": "Meaning from context 😍"
+   },
+   {
+    "who": "Joud",
+    "q": "An apprentice is someone who …",
+    "o": [
+     "learns a job by working with an expert",
+     "teaches the other tailors",
+     "buys clothes from a tailor"
+    ],
+    "a": 0,
+    "w": "Learning on the job 🪡"
+   },
+   {
+    "who": "Lama",
+    "q": "Which sentence is correct? 🛍️",
+    "o": [
+     "Many consumers want to know where their clothes are made.",
+     "Many consumptions want to know where their clothes are made.",
+     "Many consumes want to know where their clothes are made."
+    ],
+    "a": 0,
+    "w": "Consumer = person 💖"
+   },
+   {
+    "who": "Maha",
+    "q": "The advert made half the people happy and half angry. It was …",
+    "o": [
+     "controversial",
+     "hesitant",
+     "manufactured"
+    ],
+    "a": 0,
+    "w": "People disagreed = controversial 🔥"
+   },
+   {
+    "who": "Joud",
+    "q": "Last one! \"The ___ of online sales grew by 25%.\" 📈",
+    "o": [
+     "volume",
+     "brand",
+     "consumer"
+    ],
+    "a": 0,
+    "w": "Volume = amount. See you tomorrow, girls! 💕"
+   },
+   {
+    "w": "Love it! See you tomorrow, girls 💕"
+   }
+  ]
+ },
+ "u7-d2": {
+  "cls": "PSE 2B",
+  "day": 2,
+  "date": "Monday 14 December 2026",
+  "title": "Thrift Shift",
+  "group": "Thrift Queens 🛍️",
+  "members": [
+   "Maha",
+   "Joud",
+   "Lama"
+  ],
+  "theme": {
+   "a": "#B993FF",
+   "b": "#0FA38A",
+   "c": "#7FF5D4",
+   "bg": "#1A1033"
+  },
+  "intro": "Hiii {name} 🛍️ we are revising \"Thrifting goes global\" for tomorrow. 8 questions, help us pleeease!",
+  "outro": "Done, {name}! 🎉 Tomorrow: who really makes our clothes? 🧵",
+  "qs": [
+   {
+    "who": "Maha",
+    "q": "Girls 🛍️ the article is mainly about …",
+    "o": [
+     "why thrifting is popular and why some people are worried about it",
+     "how to become a reseller on TikTok",
+     "the history of second-hand shops"
+    ],
+    "a": 0,
+    "w": "The whole article, not one paragraph ✨"
+   },
+   {
+    "who": "Joud",
+    "q": "Heading \"Who are the new thrifters?\" goes with paragraph …",
+    "o": [
+     "2",
+     "1",
+     "4"
+    ],
+    "a": 0,
+    "w": "Para 2: many thrifters are not poor 💜"
+   },
+   {
+    "who": "Lama",
+    "q": "\"Thrifting is popular in Asia.\" The article …",
+    "o": [
+     "does not say this",
+     "says this is true",
+     "says this is false"
+    ],
+    "a": 0,
+    "w": "DNS! No Asia in the text 🙅‍♀️"
+   },
+   {
+    "who": "Maha",
+    "q": "What happens to most second-hand clothes?",
+    "o": [
+     "They are shipped to developing countries or thrown away.",
+     "They are sold online.",
+     "Influencers keep them."
+    ],
+    "a": 0,
+    "w": "Only about 20% is sold 😮"
+   },
+   {
+    "who": "Joud",
+    "q": "We can infer that Jacklyn Wells is probably not poor because …",
+    "o": [
+     "she thrifts as a hobby and has 400,000 followers",
+     "she buys new clothes every week",
+     "the article says she is rich"
+    ],
+    "a": 0,
+    "w": "Inference = clues, not words 🕵️‍♀️"
+   },
+   {
+    "who": "Lama",
+    "q": "The chart shows that between 2021 and 2027 sales …",
+    "o": [
+     "grow every year",
+     "go down after 2025",
+     "stay the same"
+    ],
+    "a": 0,
+    "w": "Up, up, up 📈"
+   },
+   {
+    "who": "Maha",
+    "q": "Best concluding sentence for an opinion paragraph?",
+    "o": [
+     "In short, thrifting is smart only if we buy what we need.",
+     "Also, I like the colour green.",
+     "First, thrifting is cheap."
+    ],
+    "a": 0,
+    "w": "Same main idea, new words 💅"
+   },
+   {
+    "who": "Joud",
+    "q": "Last one! Which sentence gives the OTHER side?",
+    "o": [
+     "However, people may buy more than they need.",
+     "For example, I bought a cheap bag.",
+     "In my opinion, thrifting is great."
+    ],
+    "a": 0,
+    "w": "However = the other side. Bye girls 💕"
+   },
+   {
+    "w": "Smart shopping, smart reading! See you tomorrow 💜"
+   }
+  ]
+ },
+ "u7-d3": {
+  "cls": "PSE 2B",
+  "day": 3,
+  "date": "Tuesday 15 December 2026",
+  "title": "Who Made My Clothes?",
+  "group": "Label Detectives 🏷️",
+  "members": [
+   "Maha",
+   "Joud",
+   "Lama"
+  ],
+  "theme": {
+   "a": "#9CC7F2",
+   "b": "#D9653F",
+   "c": "#FFB89A",
+   "bg": "#0B1A2E"
+  },
+  "intro": "Hiii {name} 🏷️ revising \"Offshore production\" together. 8 questions, help us pleeease!",
+  "outro": "Done, {name}! 🎉 Tomorrow: fact or opinion? 🕵️‍♀️",
+  "qs": [
+   {
+    "who": "Maha",
+    "q": "Girls 🚢 \"outsource\" means …",
+    "o": [
+     "pay another company to do the work",
+     "sell clothes in other countries",
+     "work outside in the sun"
+    ],
+    "a": 0,
+    "w": "Another company does it 🧵"
+   },
+   {
+    "who": "Joud",
+    "q": "Which word is about the cloth, like cotton and silk?",
+    "o": [
+     "textile",
+     "wage",
+     "import"
+    ],
+    "a": 0,
+    "w": "Textiles 🧶"
+   },
+   {
+    "who": "Lama",
+    "q": "\"Working conditions\" are …",
+    "o": [
+     "the situation at work: safety, hours, breaks",
+     "the workers themselves",
+     "the rules for buying clothes"
+    ],
+    "a": 0,
+    "w": "The situation, not the people 💡"
+   },
+   {
+    "who": "Maha",
+    "q": "In a dictogloss, while the teacher reads, you should write …",
+    "o": [
+     "key words and numbers",
+     "every word",
+     "nothing at all"
+    ],
+    "a": 0,
+    "w": "Key words only ✍️"
+   },
+   {
+    "who": "Joud",
+    "q": "What is the writer's position in the essay?",
+    "o": [
+     "Offshore production is harmful.",
+     "Offshore production helps everyone.",
+     "The writer has no opinion."
+    ],
+    "a": 0,
+    "w": "\"I believe it is harmful for two main reasons\" 😤"
+   },
+   {
+    "who": "Lama",
+    "q": "Which is an argument FOR outsourcing?",
+    "o": [
+     "People in developing countries line up for jobs in these factories.",
+     "Most workers are paid by the piece.",
+     "Worker protection laws are not followed."
+    ],
+    "a": 0,
+    "w": "That is what supporters say 👀"
+   },
+   {
+    "who": "Maha",
+    "q": "How many people died in the Dhaka fire in 2012?",
+    "o": [
+     "117",
+     "200",
+     "15"
+    ],
+    "a": 0,
+    "w": "117 killed, 200 injured 💔"
+   },
+   {
+    "who": "Joud",
+    "q": "Last one! The EU imported more than €29 billion of clothing in …",
+    "o": [
+     "2020",
+     "2015",
+     "2012"
+    ],
+    "a": 0,
+    "w": "2020! The book exercise says 2015, but the essay says 2020 🕵️‍♀️"
+   },
+   {
+    "w": "You are a real label detective! See you tomorrow 💙"
+   }
+  ]
  }
 };
