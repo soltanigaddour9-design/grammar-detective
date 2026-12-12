@@ -2711,5 +2711,125 @@ const TICKETS = {
     "w": "Super squad work! See you tomorrow! 🦸"
    }
   ]
+ },
+ "p1u7-d3": {
+  "cls": "PSE 1B",
+  "day": 3,
+  "date": "Tuesday 15 December 2026",
+  "title": "Who Is Great?",
+  "group": "Great Minds 💬",
+  "gav": "💬",
+  "members": [
+   "Omar",
+   "Lina",
+   "Faisal"
+  ],
+  "av": [
+   "💬",
+   "👑",
+   "💛",
+   "✍️"
+  ],
+  "theme": {
+   "a": "#FFC93C",
+   "b": "#1E40AF",
+   "c": "#FF5A5F",
+   "bg": "#050F2A"
+  },
+  "intro": "{name}! 💬 Welcome to Great Minds. 8 questions about Anna, Luis and Louis Braille. Ready?",
+  "outro": "Great thinking, {name}! 👑 Tomorrow: brave young people who changed the world. 🌍",
+  "qs": [
+   {
+    "who": "Omar",
+    "q": "Team 💬 why did Anna write to Luis?",
+    "o": [
+     "She needed advice for an essay.",
+     "She wanted a job.",
+     "She was angry with him."
+    ],
+    "a": 0,
+    "w": "Advice for her essay! ✉️"
+   },
+   {
+    "who": "Lina",
+    "q": "Luis thinks a great person is …",
+    "o": [
+     "famous and remembered by history",
+     "always a nurse",
+     "never a leader"
+    ],
+    "a": 0,
+    "w": "Famous and remembered by history. 🏛️"
+   },
+   {
+    "who": "Faisal",
+    "q": "Anna thinks great people are …",
+    "o": [
+     "kind and help other people",
+     "always men",
+     "always famous"
+    ],
+    "a": 0,
+    "w": "Kind and helpful. 💛"
+   },
+   {
+    "who": "Omar",
+    "q": "Who did Anna write about in the end?",
+    "o": [
+     "her mother",
+     "a president",
+     "an actor"
+    ],
+    "a": 0,
+    "w": "Her mother! 👩"
+   },
+   {
+    "who": "Lina",
+    "q": "Which phrase is polite disagreement?",
+    "o": [
+     "I'm sorry, but I don't agree.",
+     "You're wrong!",
+     "That's true."
+    ],
+    "a": 0,
+    "w": "I'm sorry, but I don't agree. 🙂"
+   },
+   {
+    "who": "Faisal",
+    "q": "Louis Braille invented braille when he was …",
+    "o": [
+     "fifteen",
+     "three",
+     "ten"
+    ],
+    "a": 0,
+    "w": "Fifteen! ⠃⠗⠁⠊⠇⠇⠑"
+   },
+   {
+    "who": "Omar",
+    "q": "\"Most 15-year-olds go to school, ___ Louis invented a reading system.\"",
+    "o": [
+     "but",
+     "because",
+     "so"
+    ],
+    "a": 0,
+    "w": "But: it shows a difference. ✍️"
+   },
+   {
+    "who": "Lina",
+    "q": "\"He had an ___ to remove the cancer.\"",
+    "o": [
+     "operation",
+     "echo",
+     "talent"
+    ],
+    "a": 0,
+    "w": "An operation. 🏥"
+   },
+   {
+    "w": "Great minds think together! See you tomorrow! 🏆"
+   }
+  ]
  }
 };
