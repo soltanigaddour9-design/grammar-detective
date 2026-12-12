@@ -91,7 +91,7 @@ const NO = ['Hmm 🤔 not that one… choose another one!', 'Nooo 😅 try anoth
 const YES = ['Yesss 💖', 'Exactly!! 🎉', 'Perfect 😍', 'Correct ✨', 'You\'re a genius 💜'];
 function student() {
   theme(TK.theme || {}); document.title = TK.group + ' · ' + TK.title;
-  $('#gname').textContent = TK.group; if (TK.av) $('#gav').textContent = '🚀'; $('#gsub').textContent = TK.members.join(', ') + ' · ' + TK.title; $('#prog').textContent = '0/' + TK.qs.length;
+  $('#gname').textContent = TK.group; if (TK.av) $('#gav').textContent = TK.gav || '🚀'; $('#gsub').textContent = TK.members.join(', ') + ' · ' + TK.title; $('#prog').textContent = '0/' + TK.qs.length;
   const j = document.createElement('div'); j.className = 'join';
   j.innerHTML = `<div class="card"><div class="big">${TK.av ? '🚀' : '💬'}</div><h1>${esc(TK.group)}</h1><p>${esc(TK.cls)} · Day ${TK.day} · ${esc(TK.title)}<br>${esc(TK.date)}</p><input id="nm" maxlength="20" placeholder="Your first name" autocomplete="given-name"><button class="btn" id="go">Join the chat ${TK.av ? '🚀' : '💜'}</button></div>`;
   $('#app').appendChild(j); $('#nm').focus();

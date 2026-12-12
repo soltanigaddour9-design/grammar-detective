@@ -2473,5 +2473,124 @@ const TICKETS = {
     "w": "Good luck on Thursday, team! 🍀🏆"
    }
   ]
+ },
+ "p1u7-d1": {
+  "cls": "PSE 1B",
+  "day": 1,
+  "date": "Sunday 13 December 2026",
+  "title": "Gold Rush",
+  "group": "Gold Rush Crew ⛏️",
+  "members": [
+   "Omar",
+   "Lina",
+   "Faisal"
+  ],
+  "av": [
+   "⛏️",
+   "🪙",
+   "🌊",
+   "⭐"
+  ],
+  "theme": {
+   "a": "#F5B82E",
+   "b": "#B7791F",
+   "c": "#2DBFAF",
+   "bg": "#160E07"
+  },
+  "intro": "{name}! ⛏️ Welcome to the Gold Rush Crew. 8 questions about Vince and our new words. Ready?",
+  "outro": "Great digging, {name}! 🪙 See you tomorrow for Ben's story! 🦇",
+  "qs": [
+   {
+    "who": "Omar",
+    "q": "Team ⛏️ \"a person whose job is looking for gold\" is a ...",
+    "o": [
+     "prospector",
+     "shovel",
+     "gold pan"
+    ],
+    "a": 0,
+    "w": "A prospector. ⛏️"
+   },
+   {
+    "who": "Lina",
+    "q": "True or false? \"Looking for gold is easy.\"",
+    "o": [
+     "False",
+     "True"
+    ],
+    "a": 0,
+    "w": "False: it is difficult work. 💪"
+   },
+   {
+    "who": "Faisal",
+    "q": "Who taught Vince how to find gold?",
+    "o": [
+     "a man he met",
+     "his father",
+     "a teacher"
+    ],
+    "a": 0,
+    "w": "A man he met: another prospector. 🤝"
+   },
+   {
+    "who": "Omar",
+    "q": "How much does Vince earn now?",
+    "o": [
+     "about £12,000 a year",
+     "about £50,000 a year",
+     "about £200 a year"
+    ],
+    "a": 0,
+    "w": "About £12,000 a year. 🪙"
+   },
+   {
+    "who": "Lina",
+    "q": "Gold is at the bottom of the river because it is ...",
+    "o": [
+     "heavy",
+     "light",
+     "pure"
+    ],
+    "a": 0,
+    "w": "Heavy! 🌊"
+   },
+   {
+    "who": "Faisal",
+    "q": "\"not able to see\" =",
+    "o": [
+     "blind",
+     "brave",
+     "incredible"
+    ],
+    "a": 0,
+    "w": "Blind. 👁️"
+   },
+   {
+    "who": "Omar",
+    "q": "\"Her speech ___ me to study harder.\"",
+    "o": [
+     "inspired",
+     "respected",
+     "operated"
+    ],
+    "a": 0,
+    "w": "Inspired! 💡"
+   },
+   {
+    "who": "Lina",
+    "q": "Adel is a very ___ football player. (talent)",
+    "o": [
+     "talented",
+     "talent",
+     "talenting"
+    ],
+    "a": 0,
+    "w": "Talented: talent → talented. ⭐"
+   },
+   {
+    "w": "Gold medal teamwork! See you tomorrow! 🏆⛏️"
+   }
+  ],
+  "gav": "⛏️"
  }
 };
