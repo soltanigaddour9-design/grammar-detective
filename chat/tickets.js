@@ -2951,5 +2951,125 @@ const TICKETS = {
     "w": "You are all role models today! See you tomorrow! 🏆"
    }
   ]
+ },
+ "p1u7-d5": {
+  "cls": "PSE 1B",
+  "day": 5,
+  "date": "Thursday 17 December 2026",
+  "title": "Personality Portraits",
+  "group": "Personality Club 😊",
+  "gav": "😊",
+  "members": [
+   "Omar",
+   "Lina",
+   "Faisal"
+  ],
+  "av": [
+   "😊",
+   "🙈",
+   "✅",
+   "🔬"
+  ],
+  "theme": {
+   "a": "#5EEAD4",
+   "b": "#9F1239",
+   "c": "#FDBA74",
+   "bg": "#1E0610"
+  },
+  "intro": "{name}! 😊 Welcome to the Personality Club. 8 questions about adjectives, Hayat Sindi and evidence. Ready?",
+  "outro": "Brilliant week, {name}! 😊 Enjoy the weekend. Sunday: Venn diagrams and must / should! 📝",
+  "qs": [
+   {
+    "who": "Omar",
+    "q": "Team 😊 the opposite of confident is …",
+    "o": [
+     "shy",
+     "calm",
+     "clever"
+    ],
+    "a": 0,
+    "w": "Shy. 🙈"
+   },
+   {
+    "who": "Lina",
+    "q": "\"She always keeps her promises. She is ___.\"",
+    "o": [
+     "reliable",
+     "lazy",
+     "nervous"
+    ],
+    "a": 0,
+    "w": "Reliable. ✅"
+   },
+   {
+    "who": "Faisal",
+    "q": "Which adjective is negative?",
+    "o": [
+     "lazy",
+     "calm",
+     "sensible"
+    ],
+    "a": 0,
+    "w": "Lazy. 😴"
+   },
+   {
+    "who": "Omar",
+    "q": "The opposite of patient is …",
+    "o": [
+     "impatient",
+     "unpatient",
+     "dispatient"
+    ],
+    "a": 0,
+    "w": "Impatient: im- + patient. ⏳"
+   },
+   {
+    "who": "Lina",
+    "q": "Where was Hayat Sindi born?",
+    "o": [
+     "Makkah",
+     "London",
+     "Cambridge"
+    ],
+    "a": 0,
+    "w": "Makkah. 🕋"
+   },
+   {
+    "who": "Faisal",
+    "q": "Her paper tests help …",
+    "o": [
+     "doctors in poor countries",
+     "students in London",
+     "football teams"
+    ],
+    "a": 0,
+    "w": "Doctors in poor countries. 🔬"
+   },
+   {
+    "who": "Omar",
+    "q": "Which is correct?",
+    "o": [
+     "Louis Braille is the clever inventor of braille.",
+     "Louis Braille is the inventor clever of braille.",
+     "Louis Braille is clever the inventor braille."
+    ],
+    "a": 0,
+    "w": "The + adjective + noun + of + noun. 💡"
+   },
+   {
+    "who": "Lina",
+    "q": "Best evidence for \"Greta is brave\":",
+    "o": [
+     "She protested alone at 15.",
+     "She is from Sweden.",
+     "She was on a magazine."
+    ],
+    "a": 0,
+    "w": "She protested alone at 15. 🌍"
+   },
+   {
+    "w": "Five days, five stars! Have a great weekend! ⭐"
+   }
+  ]
  }
 };
