@@ -2592,5 +2592,124 @@ const TICKETS = {
    }
   ],
   "gav": "⛏️"
+ },
+ "p1u7-d2": {
+  "cls": "PSE 1B",
+  "day": 2,
+  "date": "Monday 14 December 2026",
+  "title": "Seeing with Sound",
+  "group": "Echo Squad 🦇",
+  "gav": "🦇",
+  "members": [
+   "Omar",
+   "Lina",
+   "Faisal"
+  ],
+  "av": [
+   "🦇",
+   "🐬",
+   "👂",
+   "⚡"
+  ],
+  "theme": {
+   "a": "#22D3EE",
+   "b": "#7C3AED",
+   "c": "#F97316",
+   "bg": "#07061C"
+  },
+  "intro": "{name}! 🦇 Welcome to the Echo Squad. 8 questions about Ben and today's reading skills. Ready?",
+  "outro": "Great listening, {name}! 👂 Tomorrow: Anna and Luis disagree. Who is right? 🤔",
+  "qs": [
+   {
+    "who": "Omar",
+    "q": "Team 🦇 skimming means reading …",
+    "o": [
+     "quickly, for the general idea",
+     "every word slowly",
+     "only the last sentence"
+    ],
+    "a": 0,
+    "w": "Quickly, for the general idea. ⚡"
+   },
+   {
+    "who": "Lina",
+    "q": "How did Ben \"see\" buildings?",
+    "o": [
+     "with his ears, using sounds",
+     "with his hands",
+     "with special glasses"
+    ],
+    "a": 0,
+    "w": "With his ears! The sounds bounced off buildings. 👂"
+   },
+   {
+    "who": "Faisal",
+    "q": "True or false? Ben became blind after an operation.",
+    "o": [
+     "True",
+     "False"
+    ],
+    "a": 0,
+    "w": "True. The doctors removed his eyes. 🏥"
+   },
+   {
+    "who": "Omar",
+    "q": "When did Ben learn to click?",
+    "o": [
+     "when he was seven",
+     "when he was two",
+     "when he was sixteen"
+    ],
+    "a": 0,
+    "w": "At seven. 🔊"
+   },
+   {
+    "who": "Lina",
+    "q": "Which animals \"see\" with sound?",
+    "o": [
+     "bats and dolphins",
+     "cats and dogs",
+     "birds and fish"
+    ],
+    "a": 0,
+    "w": "Bats and dolphins! 🦇🐬"
+   },
+   {
+    "who": "Faisal",
+    "q": "\"The doctors were ___ by his talent.\"",
+    "o": [
+     "amazed",
+     "amazing",
+     "amaze"
+    ],
+    "a": 0,
+    "w": "Amazed: the feeling = -ed. 😮"
+   },
+   {
+    "who": "Omar",
+    "q": "\"Shout in the mountains and you hear an ___.\"",
+    "o": [
+     "echo",
+     "operation",
+     "talent"
+    ],
+    "a": 0,
+    "w": "An echo. 🏔️"
+   },
+   {
+    "who": "Lina",
+    "q": "Who wrote the blog post?",
+    "o": [
+     "Juliet Selby, a blog writer",
+     "Ben's mother",
+     "a doctor"
+    ],
+    "a": 0,
+    "w": "Juliet Selby. Look at the 'About me' box! ✍️"
+   },
+   {
+    "w": "Super squad work! See you tomorrow! 🦸"
+   }
+  ]
  }
 };
