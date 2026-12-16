@@ -4689,5 +4689,118 @@ const TICKETS = {
     "w": "Good luck tomorrow, girls! 🍀💙"
    }
   ]
+ },
+ "pv-lina": {
+  "cls": "PSE 2B",
+  "day": 5,
+  "date": "Thursday 17 December 2026",
+  "title": "On Air: active and passive",
+  "group": "Lina's Fan Club 🎙️",
+  "members": [
+   "Maha",
+   "Joud",
+   "Lama"
+  ],
+  "theme": {
+   "a": "#FF9EC4",
+   "b": "#C2417F",
+   "c": "#E7B8FF",
+   "bg": "#2A0F2B"
+  },
+  "intro": "Hiii {name} 🎙️ we're listening to Lina's show and we have 8 questions about active and passive. Help us!",
+  "outro": "Done, {name}! 🎉 You're ready for the radio. See you on Sunday 💗",
+  "qs": [
+   {
+    "who": "Maha",
+    "q": "Girls 🎙️ Joud's mum says: \"Lina's show ___ by millions of families every Friday.\"",
+    "o": [
+     "is watched",
+     "watches",
+     "are watched"
+    ],
+    "a": 0,
+    "w": "The show is the topic, and it is ONE show → is watched 📺"
+   },
+   {
+    "who": "Lama",
+    "q": "Which sentence keeps LINA'S SONGS as the topic?",
+    "o": [
+     "Her songs are played in cafés across Riyadh.",
+     "Cafés across Riyadh play her songs.",
+     "People in Riyadh play her songs in cafés."
+    ],
+    "a": 0,
+    "w": "Start with the topic: Her songs … 🎶"
+   },
+   {
+    "who": "Joud",
+    "q": "In \"Her music is often heard\", how do we usually say \"is\"? 🗣️",
+    "o": [
+     "weak and linked: music‿is‿often",
+     "strong and stressed: music IS often",
+     "we leave it out: music often heard"
+    ],
+    "a": 0,
+    "w": "is is short, weak and linked 💫"
+   },
+   {
+    "who": "Maha",
+    "q": "Her manager wrote: \"Lina is invited new guests every week.\" What's wrong? 🤔",
+    "o": [
+     "Lina does the inviting, so it must be active: Lina invites new guests.",
+     "It should be \"are invited\" because guests is plural.",
+     "Nothing. It is correct."
+    ],
+    "a": 0,
+    "w": "Lina does it → active 💁‍♀️"
+   },
+   {
+    "who": "Lama",
+    "q": "Why does the radio say \"Her music is often heard on the radio\" without naming the listeners?",
+    "o": [
+     "The listeners are people in general, so naming them adds nothing.",
+     "A passive sentence can never have a doer.",
+     "Because it happened in the past."
+    ],
+    "a": 0,
+    "w": "Unknown or obvious doer → leave it out 🙊"
+   },
+   {
+    "who": "Joud",
+    "q": "Which sentence REALLY needs by + doer? 👀",
+    "o": [
+     "Her online classes are watched by 50,000 students.",
+     "Her songs are written by someone at home.",
+     "Her music is heard by people on the radio."
+    ],
+    "a": 0,
+    "w": "50,000 students = new, important information 📊"
+   },
+   {
+    "who": "Maha",
+    "q": "\"Salma makes short films. Local cinemas often show her films on Fridays.\" Best second sentence for her festival profile? 🎬",
+    "o": [
+     "Her films are often shown on Fridays.",
+     "Her films were often shown on Fridays.",
+     "Her films are often show on Fridays."
+    ],
+    "a": 0,
+    "w": "Films first, now and in general, past participle shown ✨"
+   },
+   {
+    "who": "Lama",
+    "q": "Last one! Uni lab report 🔬 Which sentence is most natural?",
+    "o": [
+     "The samples are tested every two hours.",
+     "The samples test every two hours.",
+     "Someone tests the samples every two hours."
+    ],
+    "a": 0,
+    "w": "Reports focus on the process → passive 🧪"
+   },
+   {
+    "w": "Lina says thank you for listening! 🎙️💗"
+   }
+  ]
  }
 };
