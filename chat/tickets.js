@@ -4802,5 +4802,231 @@ const TICKETS = {
     "w": "Lina says thank you for listening! 🎙️💗"
    }
   ]
+ },
+ "u7-tue22": {
+  "cls": "PSE 2B",
+  "day": 7,
+  "date": "Tuesday 22 December 2026",
+  "title": "Dear Reader",
+  "group": "Rose Society 🌹",
+  "members": [
+   "Maha",
+   "Joud",
+   "Lama"
+  ],
+  "theme": {
+   "a": "#E8C98F",
+   "b": "#8E2B3B",
+   "c": "#F3D7DE",
+   "bg": "#2A0812"
+  },
+  "intro": "Hiii {name} 🌹 8 little questions about today, help us pleeease!",
+  "outro": "Done, {name}! 💌 Bring your plan and introduction tomorrow!",
+  "qs": [
+   {
+    "who": "Maha",
+    "q": "\"____ of fast fashion argue that it harms the planet.\" Which word? 🤔",
+    "o": [
+     "Critics",
+     "Supporters",
+     "Designers"
+    ],
+    "a": 0,
+    "w": "Critics = against 🌹"
+   },
+   {
+    "who": "Joud",
+    "q": "Choose the correct sentence 👀",
+    "o": [
+     "Supporters argue that it creates jobs.",
+     "Supporters argues that it creates jobs.",
+     "Supporters arguing that it creates jobs."
+    ],
+    "a": 0,
+    "w": "Plural subject → argue ✨"
+   },
+   {
+    "who": "Lama",
+    "q": "\"In spite of ____, many girls buy designer bags.\"",
+    "o": [
+     "the high prices",
+     "they are expensive",
+     "it is expensive"
+    ],
+    "a": 0,
+    "w": "Preposition + noun 💎"
+   },
+   {
+    "who": "Maha",
+    "q": "\"Instead of ____ new clothes, try thrifting.\"",
+    "o": [
+     "buying",
+     "buy",
+     "to buy"
+    ],
+    "a": 0,
+    "w": "Preposition + -ing 👗"
+   },
+   {
+    "who": "Joud",
+    "q": "\"This means that a lot of clothing is thrown away.\" What does \"This\" do?",
+    "o": [
+     "It points back to an earlier idea",
+     "It adds a new idea",
+     "It shows a contrast"
+    ],
+    "a": 0,
+    "w": "this / that / these point back 👆"
+   },
+   {
+    "who": "Lama",
+    "q": "Which word is a TRANSITION? 🔗",
+    "o": [
+     "Furthermore",
+     "they",
+     "clothing"
+    ],
+    "a": 0,
+    "w": "Furthermore = adding more 💫"
+   },
+   {
+    "who": "Maha",
+    "q": "The first sentence of a body paragraph is the …",
+    "o": [
+     "topic sentence",
+     "thesis statement",
+     "final statement"
+    ],
+    "a": 0,
+    "w": "Topic sentence = the argument 🌹"
+   },
+   {
+    "who": "Joud",
+    "q": "A strong thesis gives …",
+    "o": [
+     "your position and your reasons",
+     "only the topic",
+     "a question to the reader"
+    ],
+    "a": 0,
+    "w": "Position + reasons 👑"
+   },
+   {
+    "w": "Gorgeous work 🌹 Tomorrow we write the whole essay ✍️"
+   }
+  ]
+ },
+ "u7-wed23": {
+  "cls": "PSE 2B",
+  "day": 8,
+  "date": "Wednesday 23 December 2026",
+  "title": "Sealed and Ready",
+  "group": "Tea Rose Club 🫖",
+  "members": [
+   "Maha",
+   "Joud",
+   "Lama"
+  ],
+  "theme": {
+   "a": "#E3C99A",
+   "b": "#7E2A2A",
+   "c": "#F2D9C9",
+   "bg": "#2E1A12"
+  },
+  "intro": "Hiii {name} 🫖 mini mock before Thursday! 8 questions, help us pleeease!",
+  "outro": "Done, {name}! 💌 You are sealed and ready for Thursday!",
+  "qs": [
+   {
+    "who": "Lama",
+    "q": "In a body paragraph, what comes right after \"Supporters argue that …\"? 🤔",
+    "o": [
+     "My answer: \"However, …\"",
+     "The thesis",
+     "A new topic"
+    ],
+    "a": 0,
+    "w": "The other side, then my answer 💛"
+   },
+   {
+    "who": "Maha",
+    "q": "\"Fast fashion has a negative impact ____ the environment.\"",
+    "o": [
+     "on",
+     "in",
+     "to"
+    ],
+    "a": 0,
+    "w": "impact ON 🌍"
+   },
+   {
+    "who": "Joud",
+    "q": "\"Cheap clothes lead ____ more waste.\"",
+    "o": [
+     "to",
+     "on",
+     "for"
+    ],
+    "a": 0,
+    "w": "lead TO ✨"
+   },
+   {
+    "who": "Lama",
+    "q": "The noun of \"consume\" is …",
+    "o": [
+     "consumption",
+     "consumer",
+     "consuming"
+    ],
+    "a": 0,
+    "w": "consumer = the person, consumption = the thing 🛍️"
+   },
+   {
+    "who": "Maha",
+    "q": "\"to pay another company to do work for you\" = ?",
+    "o": [
+     "outsource",
+     "import",
+     "hesitate"
+    ],
+    "a": 0,
+    "w": "outsource 🏭"
+   },
+   {
+    "who": "Joud",
+    "q": "\"Most Saudi women prefer renting.\" The text does not mention it. The answer is …",
+    "o": [
+     "DNS",
+     "T",
+     "F"
+    ],
+    "a": 0,
+    "w": "No line in the text = DNS 🔎"
+   },
+   {
+    "who": "Lama",
+    "q": "Which one is an OPINION? 👀",
+    "o": [
+     "Renting is a smart choice.",
+     "A designer dress can cost thousands of riyals.",
+     "Rental companies opened in Saudi Arabia."
+    ],
+    "a": 0,
+    "w": "\"smart\" is a judgement = opinion 💭"
+   },
+   {
+    "who": "Maha",
+    "q": "What does a good conclusion NOT have?",
+    "o": [
+     "a new idea",
+     "my position again",
+     "a final statement"
+    ],
+    "a": 0,
+    "w": "No new ideas in the conclusion 🔒"
+   },
+   {
+    "w": "Sealed with love 💌 See you at 10:00 sharp tomorrow, girls!"
+   }
+  ]
  }
 };
