@@ -5028,5 +5028,245 @@ const TICKETS = {
     "w": "Sealed with love 💌 See you at 10:00 sharp tomorrow, girls!"
    }
   ]
+ },
+ "p1u7-tue22": {
+  "cls": "PSE 1B",
+  "day": 8,
+  "date": "Tuesday 22 December 2026",
+  "title": "The Inspirers: Episode 1",
+  "group": "Cinema Club 🎬",
+  "gav": "🎬",
+  "members": [
+   "Omar",
+   "Lina",
+   "Faisal"
+  ],
+  "av": [
+   "🎬",
+   "🍿",
+   "🎟️",
+   "⭐"
+  ],
+  "theme": {
+   "a": "#F59A3C",
+   "b": "#0C2329",
+   "c": "#2EC4B6",
+   "bg": "#04090B"
+  },
+  "intro": "{name}! 🎬 Episode 1 review: 8 questions on words and reading. Action!",
+  "outro": "That's a wrap, {name}! 🍿 Tomorrow: Episode 2, Final Cut.",
+  "qs": [
+   {
+    "who": "Omar",
+    "q": "🎬 \"The doctors were ___ by Ben's talent.\"",
+    "o": [
+     "amazed",
+     "amazing",
+     "amaze"
+    ],
+    "a": 0,
+    "w": "-ed = how people FEEL 😮"
+   },
+   {
+    "who": "Lina",
+    "q": "\"Helen Keller is an ___ for many blind people.\"",
+    "o": [
+     "inspiration",
+     "inspire",
+     "inspiring"
+    ],
+    "a": 0,
+    "w": "an + NOUN → inspiration ✨"
+   },
+   {
+    "who": "Faisal",
+    "q": "\"The workers went on ___ because their pay was low.\"",
+    "o": [
+     "strike",
+     "protest",
+     "tournament"
+    ],
+    "a": 0,
+    "w": "go on strike ✊"
+   },
+   {
+    "who": "Omar",
+    "q": "The opposite of \"patient\" is …",
+    "o": [
+     "impatient",
+     "unpatient",
+     "dispatient"
+    ],
+    "a": 0,
+    "w": "im- before p: impatient ⏳"
+   },
+   {
+    "who": "Lina",
+    "q": "\"She always keeps her promises.\" She is …",
+    "o": [
+     "reliable",
+     "shy",
+     "calm"
+    ],
+    "a": 0,
+    "w": "Reliable = people can trust you 🤝"
+   },
+   {
+    "who": "Faisal",
+    "q": "\"Helen was born blind and deaf.\" True or false?",
+    "o": [
+     "False: an illness made her blind and deaf at 19 months",
+     "True: she was born like that",
+     "The text does not say"
+    ],
+    "a": 0,
+    "w": "Evidence: \"When she was 19 months old, she became very ill\" 🔍"
+   },
+   {
+    "who": "Omar",
+    "q": "A True / False question: what do you do first?",
+    "o": [
+     "Find the key word and read that sentence slowly",
+     "Read the whole text twice",
+     "Guess quickly"
+    ],
+    "a": 0,
+    "w": "Key word, then that sentence 🎯"
+   },
+   {
+    "who": "Lina",
+    "q": "Helen and Ben BOTH …",
+    "o": [
+     "became blind as small children",
+     "were deaf",
+     "clicked to \"see\""
+    ],
+    "a": 0,
+    "w": "Both: blind very young. That goes in the middle of the Venn 🔵🟠"
+   },
+   {
+    "w": "Episode 1 complete! See you tomorrow for the Final Cut 🎬"
+   }
+  ]
+ },
+ "p1u7-wed23": {
+  "cls": "PSE 1B",
+  "day": 9,
+  "date": "Wednesday 23 December 2026",
+  "title": "Final Cut: Episode 2",
+  "group": "Final Cut Crew 🎥",
+  "gav": "🎥",
+  "members": [
+   "Omar",
+   "Lina",
+   "Faisal"
+  ],
+  "av": [
+   "🎥",
+   "✂️",
+   "🏆",
+   "⭐"
+  ],
+  "theme": {
+   "a": "#E63946",
+   "b": "#1E1012",
+   "c": "#C9CED6",
+   "bg": "#050505"
+  },
+  "intro": "{name}! 🎥 Final Cut: 8 questions before tomorrow. Roll camera!",
+  "outro": "Final cut done, {name}! 🏆 You are ready for tomorrow's premiere.",
+  "qs": [
+   {
+    "who": "Faisal",
+    "q": "\"You ___ use your phone during the test.\" (not allowed)",
+    "o": [
+     "mustn't",
+     "don't have to",
+     "should"
+    ],
+    "a": 0,
+    "w": "mustn't = NOT allowed 📵"
+   },
+   {
+    "who": "Omar",
+    "q": "\"You ___ bring a dictionary. I have one.\" (not necessary)",
+    "o": [
+     "don't have to",
+     "mustn't",
+     "must"
+    ],
+    "a": 0,
+    "w": "don't have to = no need 📘"
+   },
+   {
+    "who": "Lina",
+    "q": "Which is correct?",
+    "o": [
+     "the director of the hospital",
+     "the director the hospital",
+     "the hospital director of"
+    ],
+    "a": 0,
+    "w": "NOUN + of + NOUN 🏥"
+   },
+   {
+    "who": "Faisal",
+    "q": "\"Yesterday we ___ stay late at university.\"",
+    "o": [
+     "had to",
+     "must",
+     "have to"
+    ],
+    "a": 0,
+    "w": "Past of must = had to ⏪"
+   },
+   {
+    "who": "Omar",
+    "q": "Fix it: \"My mother very patient.\"",
+    "o": [
+     "My mother is very patient.",
+     "My mother very is patient.",
+     "My mother patient very."
+    ],
+    "a": 0,
+    "w": "Don't forget BE! ✅"
+   },
+   {
+    "who": "Lina",
+    "q": "The best topic sentence …",
+    "o": [
+     "names the person and the qualities",
+     "gives a small fact",
+     "asks a question"
+    ],
+    "a": 0,
+    "w": "Person + qualities = the plan of the paragraph 🎯"
+   },
+   {
+    "who": "Faisal",
+    "q": "Which concluding sentence is best?",
+    "o": [
+     "In short, Boyan proves that one young person's idea can clean the planet.",
+     "Boyan also has a brother.",
+     "Boyan was born in the Netherlands."
+    ],
+    "a": 0,
+    "w": "Main idea in new words, no new facts 🏁"
+   },
+   {
+    "who": "Omar",
+    "q": "The full-mark paragraph is …",
+    "o": [
+     "topic sentence + 3 qualities with examples + conclusion",
+     "one long sentence",
+     "only examples"
+    ],
+    "a": 0,
+    "w": "The formula! 🏆"
+   },
+   {
+    "w": "That's a wrap! Good luck tomorrow 🍀🎬"
+   }
+  ]
  }
 };
