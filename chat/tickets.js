@@ -5381,5 +5381,457 @@ const TICKETS = {
     "w": "You are gold ✨ see you tomorrow, girls!"
    }
   ]
+ },
+ "u8-d2": {
+  "cls": "PSE 2B",
+  "day": 2,
+  "date": "Monday 28 December 2026",
+  "title": "Gold or Cars?",
+  "group": "Gold Girls 💛",
+  "members": [
+   "Maha",
+   "Joud",
+   "Lama"
+  ],
+  "theme": {
+   "a": "#FFD98A",
+   "b": "#B97A00",
+   "c": "#2447A5",
+   "bg": "#2E1F00"
+  },
+  "intro": "Hiii {name} 🚗 gold or classic cars? Help us with 8 questions!",
+  "outro": "Done, {name}! 🎉 Tomorrow: where does your money go?",
+  "qs": [
+   {
+    "who": "Maha",
+    "q": "Girls 🚗✨ to skim an article, I should read …",
+    "o": [
+     "the title, the first and last paragraphs and the first sentences",
+     "every word slowly",
+     "only the numbers"
+    ],
+    "a": 0,
+    "w": "Fast and general 👀"
+   },
+   {
+    "who": "Joud",
+    "q": "What is the main idea of paragraph 3?",
+    "o": [
+     "classic cars as an investment",
+     "the price of gold over time",
+     "the history of Ferrari"
+    ],
+    "a": 0,
+    "w": "Cars you can enjoy AND sell 🚗"
+   },
+   {
+    "who": "Lama",
+    "q": "I need the price of gold in 2020. I should …",
+    "o": [
+     "scan for $ and 2020",
+     "read the text aloud",
+     "read only the title"
+    ],
+    "a": 0,
+    "w": "Scan = look for one thing 🔍"
+   },
+   {
+    "who": "Maha",
+    "q": "Fact or opinion? \"Luckily, gold is expensive again.\" 😅",
+    "o": [
+     "opinion",
+     "fact",
+     "both"
+    ],
+    "a": 0,
+    "w": "Luckily = a feeling word"
+   },
+   {
+    "who": "Joud",
+    "q": "Which one is a FACT?",
+    "o": [
+     "One classic car sold for $4.1 million in 2010.",
+     "Classic cars are the most beautiful cars.",
+     "Everybody should buy gold."
+    ],
+    "a": 0,
+    "w": "We can check it ✅"
+   },
+   {
+    "who": "Lama",
+    "q": "\"It is easy to clean gold with warm water and soap.\" In a text about gold, this is …",
+    "o": [
+     "a fact, because we can test it",
+     "an opinion, because it says easy",
+     "an opinion, because gold is beautiful"
+    ],
+    "a": 0,
+    "w": "Easy is not always an opinion 😉"
+   },
+   {
+    "who": "Maha",
+    "q": "Finish my sentence: \"I would invest in land …\"",
+    "o": [
+     "because it usually goes up in value.",
+     "because of it usually go up in value.",
+     "so that land."
+    ],
+    "a": 0,
+    "w": "because + subject + verb 💛"
+   },
+   {
+    "who": "Joud",
+    "q": "Last one! My first sentence says gold is a good idea. My last sentence should …",
+    "o": [
+     "say the same opinion in other words",
+     "say that gold is a bad idea",
+     "start a new topic"
+    ],
+    "a": 0,
+    "w": "Same opinion from start to end. Bye girls! 💛"
+   },
+   {
+    "w": "You are rich in English now 💛 bye!"
+   }
+  ]
+ },
+ "u8-d3": {
+  "cls": "PSE 2B",
+  "day": 3,
+  "date": "Tuesday 29 December 2026",
+  "title": "Money In, Money Out",
+  "group": "Gold Girls 💛",
+  "members": [
+   "Maha",
+   "Joud",
+   "Lama"
+  ],
+  "theme": {
+   "a": "#FF8FBF",
+   "b": "#A00C4A",
+   "c": "#F7B733",
+   "bg": "#33061A"
+  },
+  "intro": "Hiii {name} 💸 where did all my money go?! Help us with 8 questions!",
+  "outro": "Done, {name}! 🎉 Tomorrow: words worth gold.",
+  "qs": [
+   {
+    "who": "Maha",
+    "q": "Girls 💸 my salary, my gifts and the money from my small shop are my …",
+    "o": [
+     "income",
+     "expenditure",
+     "inequality"
+    ],
+    "a": 0,
+    "w": "Money IN = INcome 💖"
+   },
+   {
+    "who": "Joud",
+    "q": "And rent, petrol and coffee (too much coffee ☕) are my …",
+    "o": [
+     "expenditure",
+     "income",
+     "savings"
+    ],
+    "a": 0,
+    "w": "Money out!"
+   },
+   {
+    "who": "Lama",
+    "q": "\"Location is an important ____ when you choose a flat.\"",
+    "o": [
+     "factor",
+     "income",
+     "standard of living"
+    ],
+    "a": 0,
+    "w": "One of the things that matter 🏠"
+   },
+   {
+    "who": "Maha",
+    "q": "What is the best summary of Reading 2?",
+    "o": [
+     "Economic changes do not affect all income groups in the same way.",
+     "Japan became rich after the war.",
+     "Americans spend a lot on housing."
+    ],
+    "a": 0,
+    "w": "A summary covers the whole text 📖"
+   },
+   {
+    "who": "Joud",
+    "q": "In Figure 1, median household income in the US …",
+    "o": [
+     "rose steadily",
+     "fell slowly",
+     "did not change"
+    ],
+    "a": 0,
+    "w": "Up, up, up 📈"
+   },
+   {
+    "who": "Lama",
+    "q": "Which sentence is correct?",
+    "o": [
+     "The cost of houses has risen.",
+     "The cost of houses have risen.",
+     "The cost of houses are risen."
+    ],
+    "a": 0,
+    "w": "The cost … has 💡"
+   },
+   {
+    "who": "Maha",
+    "q": "Finish it: \"Rent has risen. ____, many families have less money for savings.\"",
+    "o": [
+     "As a result",
+     "In spite of",
+     "Because"
+    ],
+    "a": 0,
+    "w": "Cause first, then the result ➡️"
+   },
+   {
+    "who": "Joud",
+    "q": "Last one! \"Food prices ____ risen since 2020.\"",
+    "o": [
+     "have",
+     "has",
+     "is"
+    ],
+    "a": 0,
+    "w": "Prices = many. Bye girls! 💖"
+   },
+   {
+    "w": "Love you girls, save your money 💖"
+   }
+  ]
+ },
+ "u8-d4": {
+  "cls": "PSE 2B",
+  "day": 4,
+  "date": "Wednesday 30 December 2026",
+  "title": "Words Worth Gold",
+  "group": "Gold Girls 💛",
+  "members": [
+   "Maha",
+   "Joud",
+   "Lama"
+  ],
+  "theme": {
+   "a": "#7FE0BB",
+   "b": "#0B8F64",
+   "c": "#F7B733",
+   "bg": "#04261B"
+  },
+  "intro": "Hiii {name} 💚 so many words today! Help us with 8 questions!",
+  "outro": "Done, {name}! 🎉 Have a sparkling weekend. Sunday: up, down, steady!",
+  "qs": [
+   {
+    "who": "Maha",
+    "q": "Girls 💚 \"My brother works for a ____ company.\"",
+    "o": [
+     "financial",
+     "finance",
+     "financially"
+    ],
+    "a": 0,
+    "w": "A noun comes after it, so adjective 💡"
+   },
+   {
+    "who": "Joud",
+    "q": "\"Better jobs can take families out of ____.\"",
+    "o": [
+     "poverty",
+     "poor",
+     "poorly"
+    ],
+    "a": 0,
+    "w": "out of + noun"
+   },
+   {
+    "who": "Lama",
+    "q": "inequality → what is the adjective?",
+    "o": [
+     "unequal",
+     "inequal",
+     "unequality"
+    ],
+    "a": 0,
+    "w": "UNequal, not in- 😅"
+   },
+   {
+    "who": "Maha",
+    "q": "Everybody wants the same abaya before Eid. The ____ is very high.",
+    "o": [
+     "demand",
+     "supply",
+     "purchase"
+    ],
+    "a": 0,
+    "w": "People WANT it 🖤"
+   },
+   {
+    "who": "Joud",
+    "q": "The shop has 500 bags and only two customers. So the price probably …",
+    "o": [
+     "goes down",
+     "goes up",
+     "does not change"
+    ],
+    "a": 0,
+    "w": "High supply, low demand 👜"
+   },
+   {
+    "who": "Lama",
+    "q": "All the money a café receives in a month is its …",
+    "o": [
+     "revenue",
+     "savings",
+     "median"
+    ],
+    "a": 0,
+    "w": "Company money = revenue ☕"
+   },
+   {
+    "who": "Maha",
+    "q": "In a line graph, where do I find the years?",
+    "o": [
+     "on the horizontal axis",
+     "on the vertical axis",
+     "in the title only"
+    ],
+    "a": 0,
+    "w": "Left to right ➡️"
+   },
+   {
+    "who": "Joud",
+    "q": "Last one! The box that explains the colours is the …",
+    "o": [
+     "legend",
+     "source",
+     "axis"
+    ],
+    "a": 0,
+    "w": "Legend! See you on Sunday, girls 💚"
+   },
+   {
+    "w": "Enjoy the workshop tomorrow, girls 💚"
+   }
+  ]
+ },
+ "u8-d5": {
+  "cls": "PSE 2B",
+  "day": 5,
+  "date": "Sunday 3 January 2027",
+  "title": "Up, Down, Steady",
+  "group": "Gold Girls 💛",
+  "members": [
+   "Maha",
+   "Joud",
+   "Lama"
+  ],
+  "theme": {
+   "a": "#7FE3EE",
+   "b": "#0A8794",
+   "c": "#E8186F",
+   "bg": "#03262B"
+  },
+  "intro": "Hiii {name} 📈 up, down, steady! Help us with 8 questions!",
+  "outro": "Done, {name}! 🎉 Tomorrow we read the line and write it.",
+  "qs": [
+   {
+    "who": "Maha",
+    "q": "Girls 📈 \"a sharp rise in prices\" = prices …",
+    "o": [
+     "rose sharply",
+     "rose slightly",
+     "were rose sharp"
+    ],
+    "a": 0,
+    "w": "Adjective + noun = verb + adverb 💡"
+   },
+   {
+    "who": "Joud",
+    "q": "Fix it please: \"There was a slightly fall in sales.\"",
+    "o": [
+     "There was a slight fall in sales.",
+     "There was a slight fell in sales.",
+     "There was slightly a fall in sales."
+    ],
+    "a": 0,
+    "w": "Before a noun: slight"
+   },
+   {
+    "who": "Lama",
+    "q": "My phone use: 2 hours, 5 hours, 1 hour, 6 hours, 2 hours 🙈 It …",
+    "o": [
+     "fluctuated",
+     "increased steadily",
+     "did not change"
+    ],
+    "a": 0,
+    "w": "Up and down, up and down"
+   },
+   {
+    "who": "Maha",
+    "q": "100, 110, 120, 130, 140. The number increased …",
+    "o": [
+     "steadily",
+     "dramatically",
+     "slightly and then sharply"
+    ],
+    "a": 0,
+    "w": "Equal steps = steadily 👣"
+   },
+   {
+    "who": "Joud",
+    "q": "Past of rise?",
+    "o": [
+     "rose",
+     "rised",
+     "raised up"
+    ],
+    "a": 0,
+    "w": "rise, rose, a rise 🌹"
+   },
+   {
+    "who": "Lama",
+    "q": "Which one is a REASON, not a fact from the graph?",
+    "o": [
+     "Streaming grew because the internet became faster.",
+     "In 2014, the two lines met.",
+     "DVD revenue was about $5,000 million in 2019."
+    ],
+    "a": 0,
+    "w": "The graph never says because 😉"
+   },
+   {
+    "who": "Maha",
+    "q": "In 2014, revenue from DVDs and streaming was …",
+    "o": [
+     "almost the same",
+     "very different",
+     "zero"
+    ],
+    "a": 0,
+    "w": "The lines cross ✖️"
+   },
+   {
+    "who": "Joud",
+    "q": "Last one! \"There was a dramatic drop ____ demand.\"",
+    "o": [
+     "in",
+     "of the",
+     "on"
+    ],
+    "a": 0,
+    "w": "a drop IN something. Bye girls! 💙"
+   },
+   {
+    "w": "Your English rose sharply today 💙"
+   }
+  ]
  }
 };
