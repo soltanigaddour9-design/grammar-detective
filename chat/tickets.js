@@ -5268,5 +5268,118 @@ const TICKETS = {
     "w": "That's a wrap! Good luck tomorrow 🍀🎬"
    }
   ]
+ },
+ "u8-d1": {
+  "cls": "PSE 2B",
+  "day": 1,
+  "date": "Sunday 27 December 2026",
+  "title": "Signs of the Economy",
+  "group": "Gold Girls 💛",
+  "members": [
+   "Maha",
+   "Joud",
+   "Lama"
+  ],
+  "theme": {
+   "a": "#8FB0FF",
+   "b": "#2447A5",
+   "c": "#F7B733",
+   "bg": "#0E1838"
+  },
+  "intro": "Hiii {name} 💛 new unit, new magazine: The Gold Issue. Help us with 8 questions about today!",
+  "outro": "Done, {name}! 🎉 Tomorrow: gold or classic cars?",
+  "qs": [
+   {
+    "who": "Maha",
+    "q": "Girls 💛 in the video, why do shops order more cardboard boxes?",
+    "o": [
+     "Because people are buying more goods.",
+     "Because boxes are cheaper than bags.",
+     "Because the economy is going down."
+    ],
+    "a": 0,
+    "w": "More sales, more boxes. Economy up! 📦"
+   },
+   {
+    "who": "Joud",
+    "q": "And men buying more ties means the economy is probably …",
+    "o": [
+     "going down",
+     "going up",
+     "not changing"
+    ],
+    "a": 0,
+    "w": "Down. They want to keep their jobs 👔"
+   },
+   {
+    "who": "Lama",
+    "q": "My cousin put 2,000 riyals in a small café to make a profit. She …",
+    "o": [
+     "invested her money",
+     "afforded her money",
+     "returned her money"
+    ],
+    "a": 0,
+    "w": "Invest IN something ☕"
+   },
+   {
+    "who": "Maha",
+    "q": "\"I love that bag but I can't ____ it.\" 😭",
+    "o": [
+     "afford",
+     "invest",
+     "value"
+    ],
+    "a": 0,
+    "w": "No money = can't afford it 👜"
+   },
+   {
+    "who": "Joud",
+    "q": "I bought land for 100,000 and sold it for 130,000. The 30,000 is my …",
+    "o": [
+     "return",
+     "interest rate",
+     "share"
+    ],
+    "a": 0,
+    "w": "A high return, lucky girl ✨"
+   },
+   {
+    "who": "Lama",
+    "q": "Which sentence is correct?",
+    "o": [
+     "A house is a good investment.",
+     "A house is a good invest.",
+     "A house is a good invested."
+    ],
+    "a": 0,
+    "w": "A good + noun 🏠"
+   },
+   {
+    "who": "Maha",
+    "q": "Help me fix this: \"Some people thinks gold is safe.\"",
+    "o": [
+     "Some people think gold is safe.",
+     "Some people thinking gold is safe.",
+     "Some people is think gold is safe."
+    ],
+    "a": 0,
+    "w": "People = they think 💡"
+   },
+   {
+    "who": "Joud",
+    "q": "Last one! \"There are ____ ways to invest.\"",
+    "o": [
+     "many",
+     "much",
+     "more better"
+    ],
+    "a": 0,
+    "w": "Ways = countable, so many. See you tomorrow! 💛"
+   },
+   {
+    "w": "You are gold ✨ see you tomorrow, girls!"
+   }
+  ]
  }
 };
