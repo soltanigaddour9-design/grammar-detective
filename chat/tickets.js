@@ -6285,5 +6285,796 @@ const TICKETS = {
     "w": "Good landing, crew! 👨‍🚀"
    }
   ]
+ },
+ "p1u8-d2": {
+  "cls": "PSE 1B",
+  "day": 2,
+  "date": "Monday 28 December 2026",
+  "title": "Tickets to Space",
+  "group": "Eight Skies Crew 🚀",
+  "members": [
+   "Omar",
+   "Lina",
+   "Faisal"
+  ],
+  "theme": {
+   "a": "#FF7A1A",
+   "b": "#8F3B00",
+   "c": "#35D6D0",
+   "bg": "#0A0E22"
+  },
+  "intro": "{name}! 🎫 Your ticket to space costs 8 questions. Ready?",
+  "outro": "Boarding complete, {name}! 🚀 Tomorrow: is anybody out there? 👽",
+  "qs": [
+   {
+    "who": "Lina",
+    "q": "A flight that sells tickets to make money is a ____ flight.",
+    "o": [
+     "commercial",
+     "unmanned",
+     "public"
+    ],
+    "a": 0,
+    "w": "💵 commercial"
+   },
+   {
+    "who": "Omar",
+    "q": "No pilot inside? Then the spacecraft is …",
+    "o": [
+     "unmanned",
+     "uncommercial",
+     "beyond"
+    ],
+    "a": 0,
+    "w": "un + manned 🤖"
+   },
+   {
+    "who": "Faisal",
+    "q": "The rocket exploded, so they lost two years. That was a …",
+    "o": [
+     "setback",
+     "space race",
+     "base"
+    ],
+    "a": 0,
+    "w": "A problem that slows you down"
+   },
+   {
+    "who": "Lina",
+    "q": "Which country sent Sputnik I into space?",
+    "o": [
+     "the Soviet Union",
+     "the United States",
+     "China"
+    ],
+    "a": 0,
+    "w": "1957! 🛰️"
+   },
+   {
+    "who": "Omar",
+    "q": "What happened to Starship in 2023?",
+    "o": [
+     "It exploded, but no one was hurt.",
+     "It exploded and killed its pilot.",
+     "It landed on Mars."
+    ],
+    "a": 0,
+    "w": "Always check the proof 🔎"
+   },
+   {
+    "who": "Faisal",
+    "q": "\"Everybody should visit the moon. Buy your ticket now!\" The writer wants to …",
+    "o": [
+     "persuade",
+     "inform",
+     "explain"
+    ],
+    "a": 0,
+    "w": "should = persuade"
+   },
+   {
+    "who": "Lina",
+    "q": "What is the purpose of Reading 1?",
+    "o": [
+     "to inform readers about advances in commercial space travel",
+     "to persuade readers to live on Mars",
+     "to entertain readers with a story"
+    ],
+    "a": 0,
+    "w": "Facts, dates, numbers 📅"
+   },
+   {
+    "who": "Omar",
+    "q": "Which word opens the other side? \"____, other people would not want to live there.\"",
+    "o": [
+     "However",
+     "Also",
+     "For example"
+    ],
+    "a": 0,
+    "w": "However = the other side 🔄"
+   },
+   {
+    "w": "See you in orbit, crew! 🛰️"
+   }
+  ]
+ },
+ "p1u8-d3": {
+  "cls": "PSE 1B",
+  "day": 3,
+  "date": "Tuesday 29 December 2026",
+  "title": "Is Anybody There?",
+  "group": "Eight Skies Crew 🚀",
+  "members": [
+   "Omar",
+   "Lina",
+   "Faisal"
+  ],
+  "theme": {
+   "a": "#0E9C9C",
+   "b": "#07575C",
+   "c": "#FFB02E",
+   "bg": "#0A0E22"
+  },
+  "intro": "{name}! 👽 We received a signal with 8 questions. Can you answer?",
+  "outro": "Signal received, {name}! 📡 Tomorrow: for or against?",
+  "qs": [
+   {
+    "who": "Faisal",
+    "q": "I ____ if there is life on other planets. 🤔",
+    "o": [
+     "wonder",
+     "prove",
+     "exist"
+    ],
+    "a": 0,
+    "w": "wonder if …"
+   },
+   {
+    "who": "Lina",
+    "q": "Which one is correct?",
+    "o": [
+     "There is no evidence.",
+     "There are no evidences.",
+     "There is no an evidence."
+    ],
+    "a": 0,
+    "w": "evidence has no -s 🔎"
+   },
+   {
+    "who": "Omar",
+    "q": "The noun of \"prove\" is …",
+    "o": [
+     "proof",
+     "provement",
+     "proving"
+    ],
+    "a": 0,
+    "w": "prove → proof"
+   },
+   {
+    "who": "Faisal",
+    "q": "How many planets did the Kepler telescope find?",
+    "o": [
+     "more than 2,600",
+     "about 22",
+     "exactly 9"
+    ],
+    "a": 0,
+    "w": "Paragraph 2 🔭"
+   },
+   {
+    "who": "Lina",
+    "q": "What type of text is Reading 2?",
+    "o": [
+     "an essay",
+     "a story",
+     "a news article"
+    ],
+    "a": 0,
+    "w": "In conclusion, I do not believe that …"
+   },
+   {
+    "who": "Omar",
+    "q": "\"Governments should send more robots to Mars.\" This is …",
+    "o": [
+     "an opinion",
+     "a fact",
+     "evidence"
+    ],
+    "a": 0,
+    "w": "should = opinion"
+   },
+   {
+    "who": "Faisal",
+    "q": "What does the writer of Reading 2 believe?",
+    "o": [
+     "Life probably does not exist on other planets.",
+     "There must be life on other planets.",
+     "Kepler 22b has people."
+    ],
+    "a": 0,
+    "w": "No evidence, no life 👽"
+   },
+   {
+    "who": "Lina",
+    "q": "Which sentence supports an opinion best?",
+    "o": [
+     "Robots have not found signs of life there.",
+     "I really think so.",
+     "Everybody knows this."
+    ],
+    "a": 0,
+    "w": "Evidence is the strongest 💪"
+   },
+   {
+    "w": "Keep looking up, crew! ✨"
+   }
+  ]
+ },
+ "p1u8-d4": {
+  "cls": "PSE 1B",
+  "day": 4,
+  "date": "Wednesday 30 December 2026",
+  "title": "For or Against?",
+  "group": "Eight Skies Crew 🚀",
+  "members": [
+   "Omar",
+   "Lina",
+   "Faisal"
+  ],
+  "theme": {
+   "a": "#F7B718",
+   "b": "#5A3A00",
+   "c": "#FFD04A",
+   "bg": "#0A0E22"
+  },
+  "intro": "{name}! ⚖️ 8 questions are on the balance. Which side wins?",
+  "outro": "Balanced, {name}! ⭐ Enjoy the weekend. On Sunday we go to Mars! 🔴",
+  "qs": [
+   {
+    "who": "Omar",
+    "q": "Research ____ that sleep helps your memory. 😴",
+    "o": [
+     "shows",
+     "show",
+     "think"
+    ],
+    "a": 0,
+    "w": "research = one, no -s"
+   },
+   {
+    "who": "Lina",
+    "q": "Which sentence is possible?",
+    "o": [
+     "Experts believe that Mars had water.",
+     "Reports believe that Mars had water.",
+     "Research believe that Mars had water."
+    ],
+    "a": 0,
+    "w": "Only people believe 🧠"
+   },
+   {
+    "who": "Faisal",
+    "q": "She knows a lot about rockets. She is an ____ in rockets.",
+    "o": [
+     "expert",
+     "evidence",
+     "report"
+    ],
+    "a": 0,
+    "w": "an expert in 🚀"
+   },
+   {
+    "who": "Omar",
+    "q": "In a T-chart, \"it is dangerous\" goes under …",
+    "o": [
+     "against",
+     "for",
+     "the title"
+    ],
+    "a": 0,
+    "w": "⚖️ against"
+   },
+   {
+    "who": "Lina",
+    "q": "Which text on page 181 is against more money for space?",
+    "o": [
+     "the newspaper editorial",
+     "the International Space Agency",
+     "the government agency"
+    ],
+    "a": 0,
+    "w": "Text b 📰"
+   },
+   {
+    "who": "Faisal",
+    "q": "Which argument is the strongest?",
+    "o": [
+     "Drugs for weak bones can be tested on astronauts.",
+     "Space is cool.",
+     "Everybody likes space."
+    ],
+    "a": 0,
+    "w": "A fact beats a feeling 💪"
+   },
+   {
+    "who": "Omar",
+    "q": "Finish it: \"Some people say that space is expensive. ____, it brings medical advances.\"",
+    "o": [
+     "However",
+     "Because",
+     "For example"
+    ],
+    "a": 0,
+    "w": "However answers the other side 🔄"
+   },
+   {
+    "who": "Lina",
+    "q": "What makes an argument stronger?",
+    "o": [
+     "an example or a number",
+     "capital letters",
+     "more adjectives"
+    ],
+    "a": 0,
+    "w": "Evidence, evidence, evidence 🔎"
+   },
+   {
+    "w": "Good weekend, crew! 😎"
+   }
+  ]
+ },
+ "p1u8-d5": {
+  "cls": "PSE 1B",
+  "day": 5,
+  "date": "Sunday 3 January 2027",
+  "title": "Why Go to Mars?",
+  "group": "Eight Skies Crew 🚀",
+  "members": [
+   "Omar",
+   "Lina",
+   "Faisal"
+  ],
+  "theme": {
+   "a": "#C4311F",
+   "b": "#7A170C",
+   "c": "#8FE3FF",
+   "bg": "#0A0E22"
+  },
+  "intro": "{name}! 🔴 Welcome to Mars. 8 questions in order to test your brain!",
+  "outro": "Mission complete, {name}! 🤖 Tomorrow: because and so.",
+  "qs": [
+   {
+    "who": "Lina",
+    "q": "Which sentence is best for an essay?",
+    "o": [
+     "Studies show that Mars is cold.",
+     "Studies show, that Mars is cold.",
+     "Studies show that Mars cold."
+    ],
+    "a": 0,
+    "w": "No comma, and a verb! 🧊"
+   },
+   {
+    "who": "Omar",
+    "q": "The expert ____ that robots are safer.",
+    "o": [
+     "believes",
+     "believe",
+     "believing"
+    ],
+    "a": 0,
+    "w": "one expert believes"
+   },
+   {
+    "who": "Faisal",
+    "q": "What does the gold ring mean? 💍",
+    "o": [
+     "that",
+     "because",
+     "to"
+    ],
+    "a": 0,
+    "w": "It joins two clauses"
+   },
+   {
+    "who": "Lina",
+    "q": "NASA sent robots to Mars ____ water.",
+    "o": [
+     "to find",
+     "for to find",
+     "for find"
+    ],
+    "a": 0,
+    "w": "to + verb 💧"
+   },
+   {
+    "who": "Omar",
+    "q": "I set two alarms ____ be late. ⏰",
+    "o": [
+     "in order not to",
+     "in order no to",
+     "for not"
+    ],
+    "a": 0,
+    "w": "not comes before to"
+   },
+   {
+    "who": "Faisal",
+    "q": "\"They drilled to find ice.\" Do we know if they found it?",
+    "o": [
+     "No, it is only the plan.",
+     "Yes, they found it.",
+     "Yes, but it was water."
+    ],
+    "a": 0,
+    "w": "Purpose = plan 🤖"
+   },
+   {
+    "who": "Lina",
+    "q": "Which one is more formal?",
+    "o": [
+     "in order to explore",
+     "to explore",
+     "for exploring"
+    ],
+    "a": 0,
+    "w": "in order to = formal 🎩"
+   },
+   {
+    "who": "Omar",
+    "q": "Which sentence has a that clause AND a purpose?",
+    "o": [
+     "Experts say that we need water to live.",
+     "We need water to live.",
+     "Experts say that Mars is dry."
+    ],
+    "a": 0,
+    "w": "Two in one! 🏆"
+   },
+   {
+    "w": "Drive safely, crew! 🛞"
+   }
+  ]
+ },
+ "p1u8-d6": {
+  "cls": "PSE 1B",
+  "day": 6,
+  "date": "Monday 4 January 2027",
+  "title": "Because of the Storm",
+  "group": "Eight Skies Crew 🚀",
+  "members": [
+   "Omar",
+   "Lina",
+   "Faisal"
+  ],
+  "theme": {
+   "a": "#DD3A7E",
+   "b": "#7A1242",
+   "c": "#FFE14D",
+   "bg": "#0A0E22"
+  },
+  "intro": "{name}! ⛈️ There is a storm of 8 questions, so be ready!",
+  "outro": "Storm over, {name}! 🌤️ Bring your plan tomorrow: we build the rocket.",
+  "qs": [
+   {
+    "who": "Faisal",
+    "q": "The storm was strong, ____ the launch stopped. ⛈️",
+    "o": [
+     "so",
+     "because",
+     "that"
+    ],
+    "a": 0,
+    "w": "comma + so + result"
+   },
+   {
+    "who": "Lina",
+    "q": "They wear helmets ____ there is no air.",
+    "o": [
+     "because",
+     "so",
+     "to"
+    ],
+    "a": 0,
+    "w": "because + reason 🪖"
+   },
+   {
+    "who": "Omar",
+    "q": "Which sentence is correct?",
+    "o": [
+     "I was tired, so I slept.",
+     "Because I was tired, so I slept.",
+     "I was tired because I slept early."
+    ],
+    "a": 0,
+    "w": "One linking word is enough 😴"
+   },
+   {
+    "who": "Faisal",
+    "q": "Where is the thesis statement?",
+    "o": [
+     "at the end of the introduction",
+     "in the conclusion only",
+     "in the title"
+    ],
+    "a": 0,
+    "w": "The last sentence of paragraph 1 🚀"
+   },
+   {
+    "who": "Lina",
+    "q": "What is the job of a body paragraph?",
+    "o": [
+     "to give a reason with evidence",
+     "to say goodbye",
+     "to repeat the title"
+    ],
+    "a": 0,
+    "w": "One paragraph, one reason"
+   },
+   {
+    "who": "Omar",
+    "q": "\"In conclusion, I believe that ...\" Which rocket part is this?",
+    "o": [
+     "the last part",
+     "the nose",
+     "the second part"
+    ],
+    "a": 0,
+    "w": "The pink engine 💗"
+   },
+   {
+    "who": "Faisal",
+    "q": "Which one is a good thesis statement?",
+    "o": [
+     "In my opinion, exams should be shorter because students are tired.",
+     "This essay is about exams.",
+     "What is an exam?"
+    ],
+    "a": 0,
+    "w": "Opinion + reason ✅"
+   },
+   {
+    "who": "Lina",
+    "q": "Which words show the other side in an introduction?",
+    "o": [
+     "However",
+     "For example",
+     "In conclusion"
+    ],
+    "a": 0,
+    "w": "Some people ... However ... 🔄"
+   },
+   {
+    "w": "Stay calm, crew! 🚀"
+   }
+  ]
+ },
+ "p1u8-d7": {
+  "cls": "PSE 1B",
+  "day": 7,
+  "date": "Tuesday 5 January 2027",
+  "title": "Build Your Rocket",
+  "group": "Eight Skies Crew 🚀",
+  "members": [
+   "Omar",
+   "Lina",
+   "Faisal"
+  ],
+  "theme": {
+   "a": "#B79CFF",
+   "b": "#34178C",
+   "c": "#B8F55A",
+   "bg": "#0A0E22"
+  },
+  "intro": "{name}! 🚀 Your essay is flying. 8 questions from mission control!",
+  "outro": "In orbit, {name}! 🛰️ Tomorrow we come home and get ready for the test.",
+  "qs": [
+   {
+    "who": "Omar",
+    "q": "The thesis statement goes at the ____ of the introduction.",
+    "o": [
+     "end",
+     "beginning",
+     "middle"
+    ],
+    "a": 0,
+    "w": "Last sentence of paragraph 1 🚀"
+   },
+   {
+    "who": "Lina",
+    "q": "A good thesis has your opinion and …",
+    "o": [
+     "your reasons",
+     "your name",
+     "a question"
+    ],
+    "a": 0,
+    "w": "Opinion + two reasons ✅"
+   },
+   {
+    "who": "Faisal",
+    "q": "How many reasons go into one body paragraph?",
+    "o": [
+     "one",
+     "three",
+     "none"
+    ],
+    "a": 0,
+    "w": "One part, one reason"
+   },
+   {
+    "who": "Omar",
+    "q": "Which sentence gives evidence?",
+    "o": [
+     "Studies show that bones become weaker in space.",
+     "Space is very nice.",
+     "I like space."
+    ],
+    "a": 0,
+    "w": "Studies show that … 🔎"
+   },
+   {
+    "who": "Lina",
+    "q": "Which words start a conclusion?",
+    "o": [
+     "In conclusion",
+     "First of all",
+     "For example"
+    ],
+    "a": 0,
+    "w": "The pink engine 💗"
+   },
+   {
+    "who": "Faisal",
+    "q": "What must NOT be in the conclusion?",
+    "o": [
+     "a new reason",
+     "your opinion",
+     "the main points"
+    ],
+    "a": 0,
+    "w": "No new ideas at the end 🛑"
+   },
+   {
+    "who": "Omar",
+    "q": "What do you do after the first draft?",
+    "o": [
+     "read it and make changes",
+     "give it to the teacher at once",
+     "start a new essay"
+    ],
+    "a": 0,
+    "w": "Good writers revise ✍️"
+   },
+   {
+    "who": "Lina",
+    "q": "Your thesis says \"should\". Your conclusion says \"should not\". Is it OK?",
+    "o": [
+     "No, the opinion must be the same.",
+     "Yes, it is more interesting.",
+     "Yes, if the essay is long."
+    ],
+    "a": 0,
+    "w": "Same opinion, start to end 🎯"
+   },
+   {
+    "w": "Proud of you, crew! 💜"
+   }
+  ]
+ },
+ "p1u8-d8": {
+  "cls": "PSE 1B",
+  "day": 8,
+  "date": "Wednesday 6 January 2027",
+  "title": "Coming Home",
+  "group": "Eight Skies Crew 🚀",
+  "members": [
+   "Omar",
+   "Lina",
+   "Faisal"
+  ],
+  "theme": {
+   "a": "#1E9E5A",
+   "b": "#0C5A32",
+   "c": "#FF9A4D",
+   "bg": "#0A0E22"
+  },
+  "intro": "{name}! 🪂 Last flight before the exam. 8 questions, and you are home.",
+  "outro": "Welcome home, {name}! 🏡 Sleep well. You are ready for tomorrow.",
+  "qs": [
+   {
+    "who": "Omar",
+    "q": "Coming home! 🪂 Which one is correct?",
+    "o": [
+     "Studies show that space helps medicine.",
+     "Studies show space to help medicine.",
+     "Studies shows that space helps medicine."
+    ],
+    "a": 0,
+    "w": "show that + a full clause"
+   },
+   {
+    "who": "Lina",
+    "q": "You finished your essay. What do you check last?",
+    "o": [
+     "verbs, spelling and commas",
+     "the colour of your pen",
+     "nothing"
+    ],
+    "a": 0,
+    "w": "Five minutes to check ✅"
+   },
+   {
+    "who": "Faisal",
+    "q": "\"to happen\" means to …",
+    "o": [
+     "take place",
+     "take part",
+     "take off"
+    ],
+    "a": 0,
+    "w": "The race takes place in May 🏁"
+   },
+   {
+    "who": "Omar",
+    "q": "A person who works with you is your …",
+    "o": [
+     "colleague",
+     "customer",
+     "manager"
+    ],
+    "a": 0,
+    "w": "Unit 6: business 💼"
+   },
+   {
+    "who": "Lina",
+    "q": "It's Friday, no class. You ____ get up early.",
+    "o": [
+     "don't have to",
+     "mustn't",
+     "must"
+    ],
+    "a": 0,
+    "w": "No need = don't have to 😴"
+   },
+   {
+    "who": "Faisal",
+    "q": "When the bell rang____ everyone left.",
+    "o": [
+     ", (a comma)",
+     ". (a full stop)",
+     "nothing"
+    ],
+    "a": 0,
+    "w": "When ... , ... 🔔"
+   },
+   {
+    "who": "Omar",
+    "q": "What do you read first in a reading test?",
+    "o": [
+     "the questions",
+     "the last paragraph",
+     "the title only"
+    ],
+    "a": 0,
+    "w": "Questions first, then the text 🔎"
+   },
+   {
+    "who": "Lina",
+    "q": "You do not know one answer. What do you do?",
+    "o": [
+     "choose the best one and go on",
+     "leave it empty",
+     "stop and wait"
+    ],
+    "a": 0,
+    "w": "Never leave it empty 💪"
+   },
+   {
+    "w": "Eight skies, one crew. Good luck! 💚"
+   }
+  ]
  }
 };
