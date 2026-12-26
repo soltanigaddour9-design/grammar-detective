@@ -6172,5 +6172,118 @@ const TICKETS = {
     "w": "You are pure gold 💛 good luck tomorrow!"
    }
   ]
+ },
+ "p1u8-d1": {
+  "cls": "PSE 1B",
+  "day": 1,
+  "date": "Sunday 27 December 2026",
+  "title": "A Base on the Moon",
+  "group": "Eight Skies Crew 🚀",
+  "members": [
+   "Omar",
+   "Lina",
+   "Faisal"
+  ],
+  "theme": {
+   "a": "#7FA0FF",
+   "b": "#0F2A8A",
+   "c": "#FFC83D",
+   "bg": "#0A0E22"
+  },
+  "intro": "{name}! 🚀 Houston, we have 8 questions. Ready?",
+  "outro": "Touchdown, {name}! 🌕 Tomorrow: tickets to space.",
+  "qs": [
+   {
+    "who": "Omar",
+    "q": "Quick one 🚀 \"An important job that somebody is sent somewhere to do\" is a …",
+    "o": [
+     "mission",
+     "rocket",
+     "base"
+    ],
+    "a": 0,
+    "w": "Like a mission to Mars!"
+   },
+   {
+    "who": "Lina",
+    "q": "My uncle started his own company. He is …",
+    "o": [
+     "an entrepreneur",
+     "a entrepreneur",
+     "an astronaut"
+    ],
+    "a": 0,
+    "w": "AN entrepreneur 💼"
+   },
+   {
+    "who": "Faisal",
+    "q": "Which sentence is correct?",
+    "o": [
+     "They want to explore the moon.",
+     "They want to explore about the moon.",
+     "They want explore the moon."
+    ],
+    "a": 0,
+    "w": "explore + place, no \"about\" 🌕"
+   },
+   {
+    "who": "Omar",
+    "q": "SpaceX is not public. The government does not run it. It is a ____ company.",
+    "o": [
+     "private",
+     "beyond",
+     "crash"
+    ],
+    "a": 0,
+    "w": "private ≠ public"
+   },
+   {
+    "who": "Lina",
+    "q": "When did somebody last WALK on the moon?",
+    "o": [
+     "1972",
+     "2019",
+     "1957"
+    ],
+    "a": 0,
+    "w": "More than 50 years ago! 😮"
+   },
+   {
+    "who": "Faisal",
+    "q": "How much will it cost to send people to the moon?",
+    "o": [
+     "93 billion dollars",
+     "93 million dollars",
+     "93 thousand dollars"
+    ],
+    "a": 0,
+    "w": "Billion, with a B 💰"
+   },
+   {
+    "who": "Omar",
+    "q": "Finish it: \"I would not like to live there ____ the nights are very cold.\"",
+    "o": [
+     "because",
+     "so",
+     "but"
+    ],
+    "a": 0,
+    "w": "because + reason ❄️"
+   },
+   {
+    "who": "Lina",
+    "q": "Which sentence has no mistake?",
+    "o": [
+     "The mission is very dangerous.",
+     "The mission very dangerous.",
+     "The mission it is very dangerous."
+    ],
+    "a": 0,
+    "w": "Every sentence needs one verb ✅"
+   },
+   {
+    "w": "Good landing, crew! 👨‍🚀"
+   }
+  ]
  }
 };
