@@ -5833,5 +5833,344 @@ const TICKETS = {
     "w": "Your English rose sharply today 💙"
    }
   ]
+ },
+ "u8-d6": {
+  "cls": "PSE 2B",
+  "day": 6,
+  "date": "Monday 4 January 2027",
+  "title": "Read the Line",
+  "group": "Gold Girls 💛",
+  "members": [
+   "Maha",
+   "Joud",
+   "Lama"
+  ],
+  "theme": {
+   "a": "#C9A2F0",
+   "b": "#6A2FA0",
+   "c": "#F7B733",
+   "bg": "#1E0B33"
+  },
+  "intro": "Hiii {name} 💜 from here to there! Help us with 8 questions!",
+  "outro": "Done, {name}! 🎉 Tomorrow we finish the essay.",
+  "qs": [
+   {
+    "who": "Maha",
+    "q": "Girls 💜 \"Prices rose from 10 ____ 15 riyals.\"",
+    "o": [
+     "to",
+     "and",
+     "of"
+    ],
+    "a": 0,
+    "w": "from … to …"
+   },
+   {
+    "who": "Joud",
+    "q": "\"Between 2020 ____ 2024, my city changed a lot.\"",
+    "o": [
+     "and",
+     "to",
+     "until"
+    ],
+    "a": 0,
+    "w": "between … and … always!"
+   },
+   {
+    "who": "Lama",
+    "q": "It went from 100 to 130. This was an increase ____ 30.",
+    "o": [
+     "of",
+     "in",
+     "at"
+    ],
+    "a": 0,
+    "w": "of + the difference"
+   },
+   {
+    "who": "Maha",
+    "q": "The bag costs 990 riyals 😱 That is ____ 1,000!",
+    "o": [
+     "nearly",
+     "over",
+     "more than"
+    ],
+    "a": 0,
+    "w": "A little less = nearly"
+   },
+   {
+    "who": "Joud",
+    "q": "Which word is NOT the same as \"about\"?",
+    "o": [
+     "over",
+     "around",
+     "approximately"
+    ],
+    "a": 0,
+    "w": "Over = more than"
+   },
+   {
+    "who": "Lama",
+    "q": "What does the first sentence of a graph paragraph do?",
+    "o": [
+     "It says what the graph shows and when.",
+     "It gives your opinion.",
+     "It gives the last number."
+    ],
+    "a": 0,
+    "w": "Topic + years 📅"
+   },
+   {
+    "who": "Maha",
+    "q": "Which sentence compares?",
+    "o": [
+     "Cash fell, while card payments rose.",
+     "Cash fell steadily.",
+     "The graph shows cash payments."
+    ],
+    "a": 0,
+    "w": "while = two things at the same time"
+   },
+   {
+    "who": "Joud",
+    "q": "Last one! In body paragraph 1 I should …",
+    "o": [
+     "describe the graph, without reasons",
+     "explain why people like films",
+     "write my conclusion"
+    ],
+    "a": 0,
+    "w": "Describe first, explain tomorrow. Bye girls 💜"
+   },
+   {
+    "w": "You write like a queen 👑 bye!"
+   }
+  ]
+ },
+ "u8-d7": {
+  "cls": "PSE 2B",
+  "day": 7,
+  "date": "Tuesday 5 January 2027",
+  "title": "DVDs or Streaming?",
+  "group": "Gold Girls 💛",
+  "members": [
+   "Maha",
+   "Joud",
+   "Lama"
+  ],
+  "theme": {
+   "a": "#FFA899",
+   "b": "#C23B28",
+   "c": "#2447A5",
+   "bg": "#330D07"
+  },
+  "intro": "Hiii {name} 🎬 essay day! Help us with 8 questions!",
+  "outro": "Done, {name}! 🎉 You wrote a whole essay today!",
+  "qs": [
+   {
+    "who": "Maha",
+    "q": "Girls 🎬 which sentence is a good hook?",
+    "o": [
+     "When did you last touch a DVD?",
+     "This essay is about DVDs.",
+     "DVD revenue was $16,000 million in 2010."
+    ],
+    "a": 0,
+    "w": "Make the reader curious 👀"
+   },
+   {
+    "who": "Joud",
+    "q": "The thesis statement usually comes …",
+    "o": [
+     "at the end of the introduction",
+     "in body paragraph 2",
+     "in the first line"
+    ],
+    "a": 0,
+    "w": "Hook, background, THESIS"
+   },
+   {
+    "who": "Lama",
+    "q": "Which one is a reason for body paragraph 2?",
+    "o": [
+     "Streaming grew because one price pays for many films.",
+     "Streaming revenue rose to over $16,000 million.",
+     "The two lines crossed in 2014."
+    ],
+    "a": 0,
+    "w": "Because 😉"
+   },
+   {
+    "who": "Maha",
+    "q": "Body 1 describes. Body 2 …",
+    "o": [
+     "explains",
+     "repeats",
+     "asks questions"
+    ],
+    "a": 0,
+    "w": "Describe, then explain 🔍"
+   },
+   {
+    "who": "Joud",
+    "q": "Thesis: \"DVD sales fell because streaming became cheaper.\" Best new version?",
+    "o": [
+     "Streaming became less expensive, so people bought fewer DVDs.",
+     "DVD sales fell because streaming became cheaper.",
+     "DVDs are beautiful objects."
+    ],
+    "a": 0,
+    "w": "New words, same idea ✨"
+   },
+   {
+    "who": "Lama",
+    "q": "What should NOT be in a conclusion?",
+    "o": [
+     "a new main idea",
+     "a transition phrase",
+     "a final comment"
+    ],
+    "a": 0,
+    "w": "No new ideas at the end 🙅‍♀️"
+   },
+   {
+    "who": "Maha",
+    "q": "Which one is a final comment?",
+    "o": [
+     "If this trend continues, DVDs will probably disappear.",
+     "In conclusion,",
+     "First, the internet became faster."
+    ],
+    "a": 0,
+    "w": "A prediction 🔮"
+   },
+   {
+    "who": "Joud",
+    "q": "Last one! In the exam I have no ideas. I should …",
+    "o": [
+     "write one simple sentence about the topic and continue",
+     "leave the page empty",
+     "write about another topic"
+    ],
+    "a": 0,
+    "w": "One sentence, then the next. You can do it! 💪"
+   },
+   {
+    "w": "So proud of you 🎬💛 see you tomorrow!"
+   }
+  ]
+ },
+ "u8-d8": {
+  "cls": "PSE 2B",
+  "day": 8,
+  "date": "Wednesday 6 January 2027",
+  "title": "The Treasure Box",
+  "group": "Gold Girls 💛",
+  "members": [
+   "Maha",
+   "Joud",
+   "Lama"
+  ],
+  "theme": {
+   "a": "#BFE89B",
+   "b": "#3F7A14",
+   "c": "#E8186F",
+   "bg": "#13240A"
+  },
+  "intro": "Hiii {name} 💎 last review before the big day! 8 questions, ready?",
+  "outro": "Done, {name}! 🎉 Sleep early. You are ready.",
+  "qs": [
+   {
+    "who": "Maha",
+    "q": "Girls 💎 \"She studies hard ____ she can become a nurse.\"",
+    "o": [
+     "so that",
+     "in order to",
+     "because of"
+    ],
+    "a": 0,
+    "w": "so that + she can"
+   },
+   {
+    "who": "Joud",
+    "q": "\"____ the rain, we went out.\"",
+    "o": [
+     "In spite of",
+     "Because of",
+     "Although"
+    ],
+    "a": 0,
+    "w": "In spite of + noun ☔"
+   },
+   {
+    "who": "Lama",
+    "q": "\"A company that sells fabric to designers is a …\"",
+    "o": [
+     "supplier",
+     "consumer",
+     "competitor"
+    ],
+    "a": 0,
+    "w": "supply → supplier"
+   },
+   {
+    "who": "Maha",
+    "q": "\"It is easy to clean silver with toothpaste.\" In a text, this is …",
+    "o": [
+     "a fact, because we can test it",
+     "an opinion, because of the word easy",
+     "an opinion, because silver is nice"
+    ],
+    "a": 0,
+    "w": "Test it ✅"
+   },
+   {
+    "who": "Joud",
+    "q": "The question says: \"Describe the graph and explain the data.\" I need …",
+    "o": [
+     "one paragraph to describe and one to explain",
+     "my opinion about shopping",
+     "only numbers"
+    ],
+    "a": 0,
+    "w": "Describe + explain 📈"
+   },
+   {
+    "who": "Lama",
+    "q": "I have 40 minutes. First I …",
+    "o": [
+     "plan for five minutes",
+     "write the conclusion",
+     "count the words"
+    ],
+    "a": 0,
+    "w": "A plan saves time ⏱️"
+   },
+   {
+    "who": "Maha",
+    "q": "Which sentence is correct?",
+    "o": [
+     "There are many reasons.",
+     "There is many reasons.",
+     "There are much reasons."
+    ],
+    "a": 0,
+    "w": "are + many 💡"
+   },
+   {
+    "who": "Joud",
+    "q": "Last one! My mind is empty in the exam. I …",
+    "o": [
+     "write \"Today, many people …\" and continue",
+     "leave the page",
+     "wait for ten minutes"
+    ],
+    "a": 0,
+    "w": "One sentence, then the next. Good luck, girls! 💛"
+   },
+   {
+    "w": "You are pure gold 💛 good luck tomorrow!"
+   }
+  ]
  }
 };
